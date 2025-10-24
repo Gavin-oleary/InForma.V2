@@ -46,7 +46,22 @@ class PipelineStateManager:
     """
     Manages pipeline state persistence
     Allows resuming from checkpoints
+    Handles checkpoint invalidation when upstream phases change
     """
+    
+    # Phase dependency graph (downstream depends on upstream)
+    PHASE_DEPENDENCIES = {
+        "00_preprocessing": [],
+        "01_interactive_engagement": ["00_preprocessing"],
+        "02_schema_discovery": ["00_preprocessing", "01_interactive_engagement"],  # Schema can use interactive results
+        "03_baseline_extraction": ["00_preprocessing", "02_schema_discovery"],
+        "04_llm_enrichment": ["00_preprocessing", "03_baseline_extraction"],
+        "05_artifact_creation": ["04_llm_enrichment"],
+        "06_vector_population": ["05_artifact_creation"],  # Depends on artifact creation
+        "07_knowledge_graph": ["04_llm_enrichment"],
+        "08_generate_reports": ["04_llm_enrichment"],
+        "09_conflict_detection": ["04_llm_enrichment"]
+    }
     
     def __init__(self, output_dir: Path):
         self.output_dir = Path(output_dir)
@@ -253,6 +268,84 @@ class PipelineStateManager:
             logger.info(f"Deleted checkpoint: {checkpoint_path.name}")
         
         self.save_state()
+    
+    def get_downstream_phases(self, phase_name: str) -> List[str]:
+        """
+        Get all phases that depend on the given phase (directly or indirectly).
+        
+        Args:
+            phase_name: Phase to check
+            
+        Returns:
+            List of downstream phase names
+        """
+        downstream = set()
+        
+        # Find all phases that depend on this one
+        for phase, dependencies in self.PHASE_DEPENDENCIES.items():
+            if phase_name in dependencies:
+                downstream.add(phase)
+                # Recursively find downstream phases
+                downstream.update(self.get_downstream_phases(phase))
+        
+        return sorted(list(downstream))
+    
+    def check_invalidation(self, phase_name: str) -> Dict[str, Any]:
+        """
+        Check if rerunning a phase will invalidate downstream checkpoints.
+        
+        Args:
+            phase_name: Phase that will be rerun
+            
+        Returns:
+            Dictionary with:
+                - will_invalidate: bool
+                - affected_phases: List[str] of phases that will be invalidated
+                - completed_affected: List[str] of affected phases that have checkpoints
+        """
+        if not self.state:
+            return {
+                'will_invalidate': False,
+                'affected_phases': [],
+                'completed_affected': []
+            }
+        
+        # Get all downstream phases
+        downstream = self.get_downstream_phases(phase_name)
+        
+        # Filter to only completed phases
+        completed_downstream = [
+            p for p in downstream 
+            if p in self.state.phases_completed
+        ]
+        
+        return {
+            'will_invalidate': len(completed_downstream) > 0,
+            'affected_phases': downstream,
+            'completed_affected': completed_downstream
+        }
+    
+    def invalidate_downstream(self, phase_name: str) -> List[str]:
+        """
+        Invalidate all downstream phases when a phase is rerun.
+        
+        Args:
+            phase_name: Phase that was rerun
+            
+        Returns:
+            List of invalidated phase names
+        """
+        invalidation_info = self.check_invalidation(phase_name)
+        invalidated = []
+        
+        for downstream_phase in invalidation_info['completed_affected']:
+            self.invalidate_phase(downstream_phase)
+            invalidated.append(downstream_phase)
+        
+        if invalidated:
+            logger.info(f"Invalidated {len(invalidated)} downstream phases due to {phase_name} rerun")
+        
+        return invalidated
     
     def reset_pipeline(self, keep_artifacts: bool = False):
         """Reset pipeline state (for re-running from scratch)"""
