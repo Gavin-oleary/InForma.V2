@@ -260,4 +260,100 @@ class UserPrompts:
             print("ALL PIPELINE PHASES COMPLETE! 🎉")
         
         print("="*80 + "\n")
+    
+    @staticmethod
+    def warn_invalidation(phase_name: str, affected_phases: list, non_interactive: bool = False) -> str:
+        """
+        Warn user about checkpoint invalidation.
+        
+        Args:
+            phase_name: Phase that will be rerun
+            affected_phases: List of phases that will be invalidated
+            non_interactive: If True, auto-proceed with invalidation
+            
+        Returns:
+            User choice: 'proceed', 'cancel'
+        """
+        if non_interactive:
+            logger.info(f"Non-interactive mode: Auto-invalidating {len(affected_phases)} downstream phases")
+            return 'proceed'
+        
+        print("\n" + "="*80)
+        print("⚠️  CHECKPOINT INVALIDATION WARNING")
+        print("="*80)
+        print(f"\nRerunning phase: {UserPrompts._format_phase_name(phase_name)}")
+        print(f"\nThis will invalidate {len(affected_phases)} downstream checkpoint(s):")
+        print()
+        
+        for i, affected in enumerate(affected_phases, 1):
+            print(f"  {i}. {UserPrompts._format_phase_name(affected)}")
+        
+        print("\n💡 Why invalidation happens:")
+        print("   Downstream phases depend on outputs from this phase.")
+        print("   When you rerun this phase, those outputs change,")
+        print("   making downstream checkpoints stale and invalid.")
+        print("\n🔄 What will happen:")
+        print("   • Affected checkpoints will be deleted")
+        print("   • Those phases will need to be rerun")
+        print("   • Your data will remain consistent")
+        print("\nOptions:")
+        print("  [p] Proceed with invalidation (recommended)")
+        print("  [c] Cancel and exit")
+        print("="*80)
+        
+        while True:
+            choice = input("\nYour choice [p/c]: ").strip().lower()
+            
+            if choice in ['p', 'c']:
+                if choice == 'p':
+                    logger.info(f"User approved invalidation of {len(affected_phases)} phases")
+                    return 'proceed'
+                else:
+                    logger.info("User cancelled phase rerun to avoid invalidation")
+                    return 'cancel'
+            else:
+                print("Invalid choice. Please enter 'p' or 'c'.")
+    
+    @staticmethod
+    def display_invalidation_summary(invalidated_phases: list):
+        """
+        Display summary after invalidation.
+        
+        Args:
+            invalidated_phases: List of phases that were invalidated
+        """
+        if not invalidated_phases:
+            return
+        
+        print("\n" + "="*80)
+        print(f"✓ Invalidated {len(invalidated_phases)} checkpoint(s)")
+        print("="*80)
+        
+        for phase in invalidated_phases:
+            print(f"  • {UserPrompts._format_phase_name(phase)}")
+        
+        print("\n💡 These phases will be rerun automatically if you continue the pipeline.")
+        print("="*80 + "\n")
+    
+    @staticmethod
+    def _format_phase_name(phase_id: str) -> str:
+        """
+        Format phase ID to human-readable name.
+        
+        Args:
+            phase_id: Phase ID like "03_baseline_extraction"
+            
+        Returns:
+            Formatted name like "Phase 03: Baseline Extraction"
+        """
+        if not phase_id:
+            return ""
+        
+        parts = phase_id.split('_', 1)
+        if len(parts) == 2:
+            num, name = parts
+            name_formatted = ' '.join(word.capitalize() for word in name.split('_'))
+            return f"Phase {num}: {name_formatted}"
+        else:
+            return phase_id.replace('_', ' ').title()
 
