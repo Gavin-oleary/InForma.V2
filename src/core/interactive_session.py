@@ -496,13 +496,80 @@ Example:
     def check_threshold(self) -> bool:
         """
         Check if objective threshold is met and prompt user.
-        This will be implemented in Task 2.7
+        Provides guidance on how to improve scores if below threshold.
         
         Returns:
             True if should exit, False if should continue
         """
-        # Placeholder for now
-        return False
+        THRESHOLD = 0.85
+        
+        if self.objective_score >= THRESHOLD:
+            # Met threshold - offer to continue or proceed
+            print(f"\n{'='*80}")
+            print(f"✅ Objective threshold reached! ({self.objective_score:.1%})")
+            print(f"   Quality score: {self.quality_score:.1%}")
+            print(f"{'='*80}")
+            print("\nOptions:")
+            print("  [c] Continue for higher quality (recommended if quality < 80%)")
+            print("  [p] Proceed to next phase")
+            print(f"{'='*80}")
+            
+            choice = input("\nYour choice [p/c]: ").strip().lower()
+            return choice != 'c'
+        
+        else:
+            # Below threshold - suggest improvements
+            gap = THRESHOLD - self.objective_score
+            print(f"\n{'='*80}")
+            print(f"⚠️  Objective score: {self.objective_score:.1%} (Threshold: 85%)")
+            print(f"   Gap: {gap:.1%} remaining")
+            print(f"{'='*80}")
+            
+            # Suggest improvements
+            suggestions = self.suggest_improvements()
+            if suggestions:
+                print(f"\n💡 Suggestions to improve score:")
+                for i, suggestion in enumerate(suggestions, 1):
+                    print(f"   {i}. {suggestion}")
+            
+            print(f"\n{'='*80}")
+            print("\nOptions:")
+            print("  [c] Continue with more questions")
+            print("  [s] Skip to next phase (not recommended)")
+            print(f"{'='*80}")
+            
+            choice = input("\nYour choice [c/s]: ").strip().lower()
+            return choice == 's'
+    
+    def suggest_improvements(self) -> List[str]:
+        """
+        Analyze component scores and suggest specific actions.
+        
+        Returns:
+            List of improvement suggestions
+        """
+        suggestions = []
+        
+        # Check individual components
+        if self.coherence_score < 0.7:
+            suggestions.append("Provide more complete, well-structured answers with clear context")
+        
+        if self.grounding_score < 0.7:
+            suggestions.append("Reference specific document names, prefixes, or patterns you observe")
+        
+        if self.consistency_score < 0.7:
+            suggestions.append("Review previous answers for potential contradictions")
+        
+        if self.completeness_score < 0.7:
+            suggestions.append("Give more detailed answers (aim for 30-50 words minimum)")
+        
+        if self.specificity_score < 0.7:
+            suggestions.append("Include specific examples, numbers, or technical terms")
+        
+        if not suggestions:
+            suggestions.append("Answer remaining questions to build more comprehensive understanding")
+        
+        return suggestions
     
     def display_progress(self):
         """
