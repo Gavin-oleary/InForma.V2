@@ -150,7 +150,7 @@ async def run_preprocessing(
         print(f"Documents processed: {total_docs - failed_docs}/{total_docs}")
         print(f"Processing time: {metrics.phase_timings.get('00_preprocessing', 0):.1f}s")
         print(f"Output saved to: {output_dir}")
-        print(f"\nNext phase: 01_schema_discovery.py")
+        print(f"\nNext phase: 01_interactive_engagement.py")
         print(f"{'='*80}\n")
     
     except Exception as e:
