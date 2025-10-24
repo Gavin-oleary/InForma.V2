@@ -102,6 +102,7 @@ class InteractiveSession:
             
             # Generate questions
             questions = await self.generate_questions()
+            self.questions = questions  # Store for should_exit check
             
             if not questions:
                 logger.info("No more questions to ask")
@@ -147,10 +148,94 @@ class InteractiveSession:
         Returns:
             List of 3-5 broad questions
         """
-        # This will be implemented in Task 2.3
-        # For now, return placeholder
-        logger.info("Generating broad questions (placeholder)")
-        return []
+        logger.info("Generating broad questions based on corpus statistics")
+        
+        # Build context from observable statistics
+        stats_summary = self._build_stats_summary()
+        
+        prompt = f"""You are analyzing a document corpus to understand its purpose and structure.
+
+Observable Statistics:
+- Total documents: {self.basic_stats['total_documents']}
+- File types: {', '.join(f"{ext} ({count})" for ext, count in list(self.basic_stats['file_extensions'].items())[:5])}
+- Common filename prefixes: {', '.join(self.basic_stats['filename_prefixes'][:8])}
+- Average document length: {self.basic_stats['structural_elements']['avg_word_count']:.0f} words
+- Documents with sections: {self.basic_stats['structural_elements']['docs_with_sections_pct']:.1f}%
+- Documents with tables: {self.basic_stats['structural_elements']['docs_with_tables_pct']:.1f}%
+
+Generate 3-5 broad, high-level questions to understand:
+1. The overall PURPOSE of this document collection
+2. The DOMAIN or INDUSTRY it belongs to
+3. The PRIMARY DOCUMENT TYPES and their uses
+4. The ORGANIZATIONAL STRUCTURE (departments, divisions, locations)
+
+Make questions specific to the observable patterns above.
+Format: Return ONLY a JSON array of objects with "question", "context", and "suggested_answers" (optional) fields.
+
+Example:
+[
+  {{"question": "What is the primary purpose of this document collection?", 
+    "context": "Based on {self.basic_stats['total_documents']} documents with common prefixes like X, Y, Z",
+    "suggested_answers": ["Technical documentation", "Procedures and policies", "Project records"]}},
+  ...
+]
+"""
+        
+        try:
+            # Call LLM to generate questions
+            response = await self.llm_caller.call_llm(prompt, max_tokens=1000, temperature=0.7)
+            
+            # Parse JSON response
+            import json
+            questions_data = json.loads(response)
+            
+            questions = []
+            for q_data in questions_data[:5]:  # Limit to 5
+                question = Question(
+                    question=q_data.get('question', ''),
+                    context=q_data.get('context', ''),
+                    suggested_answers=q_data.get('suggested_answers', [])
+                )
+                questions.append(question)
+            
+            self.total_count += len(questions)
+            logger.info(f"Generated {len(questions)} broad questions")
+            return questions
+            
+        except Exception as e:
+            logger.error(f"Failed to generate questions: {e}")
+            # Fallback to default questions
+            return self._get_fallback_questions()
+    
+    def _build_stats_summary(self) -> str:
+        """Build a concise summary of corpus statistics"""
+        summary = []
+        summary.append(f"{self.basic_stats['total_documents']} documents")
+        
+        if self.basic_stats['filename_prefixes']:
+            summary.append(f"Prefixes: {', '.join(self.basic_stats['filename_prefixes'][:5])}")
+        
+        return "; ".join(summary)
+    
+    def _get_fallback_questions(self) -> List[Question]:
+        """Return fallback questions if LLM fails"""
+        return [
+            Question(
+                question="What is the primary purpose of this document collection?",
+                context=f"Based on {self.basic_stats['total_documents']} documents",
+                suggested_answers=["Technical procedures", "Project documentation", "Regulatory compliance", "Training materials"]
+            ),
+            Question(
+                question="What industry or domain do these documents belong to?",
+                context="Consider the content, terminology, and structure",
+                suggested_answers=["Manufacturing", "Healthcare", "Finance", "Government", "Technology"]
+            ),
+            Question(
+                question="What are the main types of documents in this collection?",
+                context=f"File types: {', '.join(self.basic_stats['file_extensions'].keys())}",
+                suggested_answers=[]
+            )
+        ]
     
     async def generate_followup_questions(self) -> List[Question]:
         """
@@ -159,10 +244,71 @@ class InteractiveSession:
         Returns:
             List of 2-3 specific questions
         """
-        # This will be implemented in Task 2.3
-        # For now, return placeholder
-        logger.info("Generating follow-up questions (placeholder)")
-        return []
+        logger.info("Generating follow-up questions based on knowledge gaps")
+        
+        # Identify knowledge gaps
+        gaps = self.identify_knowledge_gaps()
+        
+        if not gaps:
+            logger.info("No knowledge gaps identified - session complete")
+            return []
+        
+        # Build current understanding summary
+        understanding_summary = f"""Current Understanding:
+- Purpose: {self.purpose_narrative or '[Not yet determined]'}
+- Structure: {self.structural_narrative or '[Not yet determined]'}
+- Domain: {self.corpus_knowledge.domain or '[Unknown]'}
+- Document Types: {', '.join(self.corpus_knowledge.primary_doc_types) if self.corpus_knowledge.primary_doc_types else '[Unknown]'}
+- Previous Answers: {len(self.qa_history)}"""
+        
+        prompt = f"""You are helping to clarify understanding of a document corpus.
+
+{understanding_summary}
+
+Knowledge Gaps Identified:
+{chr(10).join(f"- {gap}" for gap in gaps)}
+
+Generate 2-3 specific, targeted questions to fill these gaps.
+Focus on:
+1. Clarifying unclear or missing information
+2. Resolving ambiguities in previous answers
+3. Deepening understanding of key aspects
+
+Format: Return ONLY a JSON array of objects with "question" and "context" fields.
+
+Example:
+[
+  {{"question": "What specific departments or divisions use these documents?", 
+    "context": "To understand organizational structure"}},
+  ...
+]
+"""
+        
+        try:
+            # Call LLM to generate follow-up questions
+            response = await self.llm_caller.call_llm(prompt, max_tokens=800, temperature=0.6)
+            
+            # Parse JSON response
+            import json
+            questions_data = json.loads(response)
+            
+            questions = []
+            for q_data in questions_data[:3]:  # Limit to 3
+                question = Question(
+                    question=q_data.get('question', ''),
+                    context=q_data.get('context', ''),
+                    suggested_answers=q_data.get('suggested_answers', [])
+                )
+                questions.append(question)
+            
+            self.total_count += len(questions)
+            logger.info(f"Generated {len(questions)} follow-up questions")
+            return questions
+            
+        except Exception as e:
+            logger.error(f"Failed to generate follow-up questions: {e}")
+            # No fallback - return empty to end session
+            return []
     
     def identify_knowledge_gaps(self) -> List[str]:
         """
