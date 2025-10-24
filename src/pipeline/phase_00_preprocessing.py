@@ -123,6 +123,16 @@ async def run_preprocessing(
         state_manager.save_checkpoint("documents", analyzer.documents)
         print(f"  ✓ Checkpoint saved")
         
+        # Step 5: Compute observable corpus statistics
+        print("\nStep 5: Computing observable corpus statistics...")
+        from src.utils.corpus_stats import compute_basic_stats
+        basic_stats = compute_basic_stats(list(analyzer.documents.values()))
+        state_manager.save_checkpoint("basic_corpus_stats", basic_stats)
+        print(f"  ✓ Computed stats for {total_docs} documents")
+        print(f"    - File extensions: {len(basic_stats['file_extensions'])} types")
+        print(f"    - Common prefixes: {len(basic_stats['filename_prefixes'])} patterns")
+        print(f"    - Avg word count: {basic_stats['structural_elements']['avg_word_count']:.0f}")
+        
         # Metrics
         metrics.documents_processed = total_docs
         metrics.documents_failed = failed_docs
