@@ -17,7 +17,8 @@ project_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(project_root))
 
 from src.utils.state_manager import PipelineStateManager
-from src.core.llm_engagement import InteractiveLLMEngagement
+from src.core.llm_engagement import InteractiveLLMEngagement  # Legacy for clarifications file support
+from src.core.interactive_session import InteractiveSession  # New interactive session
 from src.core.document_processor import DistributedDocumentAnalyzer
 from src.utils.metrics_tracker import AnalysisMetrics
 
