@@ -392,11 +392,35 @@ Example:
     
     async def update_narratives(self, questions: List[Question], answers: List[str]):
         """
-        Update purpose and structural narratives.
-        This will be implemented in Task 2.5
+        Update purpose and structural narratives using NarrativeManager.
         """
-        # Placeholder for now
-        pass
+        from src.core.narrative_manager import NarrativeManager
+        
+        # Initialize narrative manager if needed
+        if not hasattr(self, 'narrative_manager'):
+            self.narrative_manager = NarrativeManager(self.llm_caller)
+        
+        # Update narratives for each Q&A pair
+        for q, a in zip(questions, answers):
+            if not a or not a.strip():
+                continue
+            
+            try:
+                result = await self.narrative_manager.update_narratives(
+                    new_answer=a,
+                    question=q.question,
+                    iteration=self.iteration,
+                    current_purpose=self.purpose_narrative,
+                    current_structural=self.structural_narrative
+                )
+                
+                self.purpose_narrative = result['purpose']
+                self.structural_narrative = result['structural']
+                
+            except Exception as e:
+                logger.error(f"Failed to update narrative: {e}")
+                # Continue with current narratives
+                pass
     
     async def calculate_scores(self, answers: List[str]):
         """
@@ -483,8 +507,73 @@ Example:
     def display_progress(self):
         """
         Display session state with scores and narratives.
-        This will be implemented in Task 2.6
+        Shows real-time feedback with progress bars and evolving understanding.
         """
-        # Placeholder for now
-        print(f"\n--- Iteration {self.iteration}/{self.max_iterations} ---")
+        print(f"\n{'='*80}")
+        print(f"🤖 INTERACTIVE CORPUS UNDERSTANDING - Iteration {self.iteration}/{self.max_iterations}")
+        print(f"{'='*80}")
+        
+        # Progress bars
+        obj_bar = self.make_progress_bar(self.objective_score)
+        qual_bar = self.make_progress_bar(self.quality_score)
+        
+        print(f"\n📊 PROGRESS METRICS:")
+        print(f"  Objective Score: {obj_bar} {self.objective_score:.0%} (Threshold: 85%)")
+        print(f"  Quality Score:   {qual_bar} {self.quality_score:.0%}")
+        print(f"  Questions:       {self.answered_count}/{self.total_count} answered")
+        
+        # Component scores (diagnostic)
+        if self.coherence_score > 0:
+            print(f"\n  Component Breakdown:")
+            print(f"    • Coherence:    {self.coherence_score:.1%}")
+            print(f"    • Grounding:    {self.grounding_score:.1%}")
+            print(f"    • Consistency:  {self.consistency_score:.1%}")
+            print(f"    • Completeness: {self.completeness_score:.1%}")
+            print(f"    • Specificity:  {self.specificity_score:.1%}")
+        
+        # Narratives
+        print(f"\n📚 EVOLVING UNDERSTANDING:")
+        print(f"\n  Purpose Narrative:")
+        purpose_text = self.purpose_narrative or "[Building...]"
+        print(self.wrap_text(purpose_text, prefix="    ", width=76))
+        
+        print(f"\n  Structural Narrative:")
+        structural_text = self.structural_narrative or "[Building...]"
+        print(self.wrap_text(structural_text, prefix="    ", width=76))
+        
+        print(f"\n{'='*80}\n")
+    
+    def make_progress_bar(self, score: float, length: int = 10) -> str:
+        """
+        Create visual progress bar.
+        
+        Args:
+            score: Score value (0.0-1.0)
+            length: Bar length in characters
+            
+        Returns:
+            Progress bar string
+        """
+        filled = int(score * length)
+        return f"[{'█' * filled}{'░' * (length - filled)}]"
+    
+    def wrap_text(self, text: str, prefix: str = "  ", width: int = 78) -> str:
+        """
+        Wrap text for display.
+        
+        Args:
+            text: Text to wrap
+            prefix: Prefix for each line
+            width: Maximum width
+            
+        Returns:
+            Wrapped text
+        """
+        import textwrap
+        wrapper = textwrap.TextWrapper(
+            width=width - len(prefix),
+            initial_indent=prefix,
+            subsequent_indent=prefix
+        )
+        return wrapper.fill(text)
 
