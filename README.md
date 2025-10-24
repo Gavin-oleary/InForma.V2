@@ -43,8 +43,11 @@ copy .env.example .env
 ### Run Pipeline
 
 ```bash
-# Run complete pipeline
+# Run complete pipeline (interactive prompts for optional phases)
 python scripts/run_pipeline.py --source C:\path\to\documents
+
+# Run in non-interactive mode (skip optional phases)
+python scripts/run_pipeline.py --source C:\path\to\documents --non-interactive
 
 # Or use installed command
 doc-analysis --source C:\path\to\documents
@@ -54,10 +57,13 @@ doc-analysis --source C:\path\to\documents
 
 ```bash
 # Just discover schema
-python scripts/run_pipeline.py --source C:\path\to\docs --phase 01_schema_discovery
+python scripts/run_pipeline.py --source C:\path\to\docs --phase phase_02_schema_discovery
 
 # Just baseline extraction (no LLM, free)
-python scripts/run_pipeline.py --source C:\path\to\docs --phase 03_baseline_extraction
+python scripts/run_pipeline.py --source C:\path\to\docs --phase phase_03_baseline_extraction
+
+# Apply clarifications to interactive engagement
+python scripts/run_pipeline.py --source C:\path\to\docs --phase phase_01_interactive_engagement --clarifications output/clarification_questions.json
 ```
 
 ## 📁 Project Structure
@@ -86,14 +92,17 @@ doc_analysis/
 ## 🔄 Pipeline Phases
 
 1. **Phase 00: Preprocessing** - Document discovery & ingestion
-2. **Phase 01: Schema Discovery** - LLM discovers taxonomy (30 sec, $0.20)
-3. **Phase 02: Interactive Engagement** - LLM generates questions (20 sec, $0.10)
+2. **Phase 01: Interactive Engagement** *(Optional)* - Corpus understanding Q&A (5-10 min, $0.10)
+3. **Phase 02: Schema Discovery** - LLM discovers taxonomy (30 sec, $0.20)
 4. **Phase 03: Baseline Extraction** - Fast extraction (2 min, $0)
 5. **Phase 04: LLM Enrichment** - Batched LLM calls (5 min, $7)
 6. **Phase 05: Artifact Creation** - Generate artifacts (30 sec, $0)
-7. **Phase 07: Conflict Detection** - Detect conflicts (1 min, $0.50)
-8. **Phase 08: Knowledge Graph** - Build Neo4j graph (30 sec, $0)
-9. **Phase 09: Generate Reports** - Final reports (20 sec, $0)
+7. **Phase 06: Vector Population** - Populate PGPT vector DB (1 min, $0.50)
+8. **Phase 07: Knowledge Graph** - Build Neo4j graph (30 sec, $0)
+9. **Phase 08: Generate Reports** - Final reports (20 sec, $0)
+10. **Phase 09: Conflict Detection** *(Optional)* - Detect conflicts (1-30 min, $0.50)
+
+> 💡 **Note:** Phases 01 and 09 are optional. You'll be prompted to run them during pipeline execution, or skip with `--non-interactive`.
 
 ## 🎓 Key Concepts
 
