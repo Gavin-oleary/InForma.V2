@@ -46,6 +46,7 @@ project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
 from src.utils.state_manager import PipelineStateManager
+from src.utils.user_prompts import UserPrompts
 
 # Import phase runners
 import importlib
@@ -99,7 +100,8 @@ async def run_all_phases(
     resume: bool = False,
     force_all: bool = False,
     config: dict = None,
-    stop_after: str = None
+    stop_after: str = None,
+    non_interactive: bool = False
 ):
     """Run all pipeline phases in sequence (or until stop_after phase)"""
     
@@ -113,6 +115,8 @@ async def run_all_phases(
     print(f"Mode: {'Resume' if resume else 'Force All' if force_all else 'Normal'}")
     if stop_after:
         print(f"Stop After: {stop_after}")
+    if non_interactive:
+        print(f"Non-Interactive: Yes (auto-skip prompts)")
     print(f"{'='*80}\n")
     
     # Setup output directory
@@ -178,6 +182,40 @@ async def run_all_phases(
         
         elif phase_module == "phase_09_conflict_detection":
             kwargs['use_llm'] = config.get('conflict_use_llm', True)
+        
+        # GATEKEEPING: Prompt before optional phases
+        if phase_module == "phase_01_interactive_engagement":
+            # Check if we just completed phase 00
+            if state_manager.is_phase_completed("phase_00_preprocessing"):
+                # Prompt user about interactive session
+                run_interactive = UserPrompts.prompt_interactive_session(non_interactive=non_interactive)
+                
+                if not run_interactive:
+                    # Skip phase 01
+                    print(f"[SKIP] {phase_name} (user declined)")
+                    phases_skipped += 1
+                    continue
+        
+        elif phase_module == "phase_09_conflict_detection":
+            # Get document count for time estimate
+            doc_count = 0
+            try:
+                docs = state_manager.load_checkpoint("documents")
+                doc_count = len(docs) if docs else 0
+            except:
+                pass
+            
+            # Prompt user about conflict detection
+            run_conflict = UserPrompts.prompt_conflict_detection(
+                non_interactive=non_interactive,
+                documents_count=doc_count
+            )
+            
+            if not run_conflict:
+                # Skip phase 09
+                print(f"[SKIP] {phase_name} (user declined)")
+                phases_skipped += 1
+                continue
         
         # Run phase
         print(f"\n[RUN] {phase_name}")
@@ -302,6 +340,9 @@ Examples:
   
   # Apply clarifications to phase 01 (interactive engagement)
   python run_pipeline.py --source C:/path/to/documents --phase phase_01_interactive_engagement --clarifications output/clarification_questions.json
+  
+  # Run in non-interactive mode (auto-skip optional prompts)
+  python run_pipeline.py --source C:/path/to/documents --non-interactive
 
 Available phases (in execution order):
   phase_00_preprocessing
@@ -349,6 +390,12 @@ Available phases (in execution order):
         "--force",
         action="store_true",
         help="Force rerun single phase (use with --phase)"
+    )
+    
+    parser.add_argument(
+        "--non-interactive",
+        action="store_true",
+        help="Run in non-interactive mode (auto-skip optional prompts)"
     )
     
     # Configuration options
@@ -415,7 +462,8 @@ Available phases (in execution order):
             resume=args.resume,
             force_all=args.force_all or args.force,  # Accept both --force and --force-all
             config=config,
-            stop_after=args.stop_after
+            stop_after=args.stop_after,
+            non_interactive=args.non_interactive
         ))
     
     sys.exit(0 if success else 1)
