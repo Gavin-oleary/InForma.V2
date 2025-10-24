@@ -17,7 +17,8 @@ project_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(project_root))
 
 from src.utils.state_manager import PipelineStateManager
-from src.core.llm_engagement import InteractiveLLMEngagement
+from src.core.llm_engagement import InteractiveLLMEngagement  # Legacy for clarifications file support
+from src.core.interactive_session import InteractiveSession  # New interactive session
 from src.core.document_processor import DistributedDocumentAnalyzer
 from src.utils.metrics_tracker import AnalysisMetrics
 
@@ -58,22 +59,22 @@ async def run_interactive_engagement(
         raise RuntimeError("Preprocessing phase not completed. Run 00_preprocessing.py first.")
     
     # Check if phase already completed
-    if state_manager.is_phase_completed("02_interactive_engagement") and not force_rerun and not clarifications_file:
+    if state_manager.is_phase_completed("01_interactive_engagement") and not force_rerun and not clarifications_file:
         logger.info("Interactive engagement phase already completed. Use --force to rerun.")
         return
     
     # Initialize metrics
     metrics = AnalysisMetrics()
-    metrics.start_phase("02_interactive_engagement")
+    metrics.start_phase("01_interactive_engagement")
     
     print(f"\n{'='*80}")
-    print("PHASE 02: INTERACTIVE ENGAGEMENT")
+    print("PHASE 01: INTERACTIVE ENGAGEMENT")
     print(f"{'='*80}")
     print(f"Interactive Mode: {interactive_mode}")
     print(f"Clarifications File: {clarifications_file or 'None'}")
     print()
     
-    state_manager.mark_phase_started("02_interactive_engagement")
+    state_manager.mark_phase_started("01_interactive_engagement")
     
     try:
         # Load dependencies
@@ -118,7 +119,7 @@ async def run_interactive_engagement(
                 print(f"Please review and answer them in:")
                 print(f"  {questions_path}")
                 print(f"\nThen re-run with:")
-                print(f"  --phase phase_02_interactive_engagement --clarifications {questions_path}")
+                print(f"  --phase phase_01_interactive_engagement --clarifications {questions_path}")
             else:
                 print(f"\n{'='*80}")
                 print(f"✓ CLARIFICATION COMPLETE")
@@ -161,10 +162,10 @@ async def run_interactive_engagement(
             'domain': engagement.corpus_knowledge.domain
         }
         
-        state_manager.mark_phase_completed("02_interactive_engagement", phase_data)
+        state_manager.mark_phase_completed("01_interactive_engagement", phase_data)
         
         print(f"\n{'='*80}")
-        print("PHASE 02 COMPLETE")
+        print("PHASE 01 COMPLETE")
         print(f"{'='*80}")
         print(f"Questions generated: {engagement_stats['total_questions']}")
         print(f"Questions answered: {engagement_stats['questions_answered']}")
@@ -176,15 +177,15 @@ async def run_interactive_engagement(
             print("To provide answers:")
             print(f"  1. Edit {output_dir / 'clarification_questions.json'}")
             print(f"  2. Fill in the 'answer' fields in 'unanswered_questions'")
-            print(f"  3. Rerun: --phase phase_02_interactive_engagement --clarifications clarification_questions.json")
-            print(f"\nOr skip and proceed to: 01_schema_discovery (schema will be less optimized)")
+            print(f"  3. Rerun: --phase phase_01_interactive_engagement --clarifications clarification_questions.json")
+            print(f"\nOr skip and proceed to: 02_schema_discovery (schema will be less optimized)")
         
-        print(f"\nNext phase: 01_schema_discovery.py (will use corpus knowledge from this phase)")
+        print(f"\nNext phase: 02_schema_discovery.py (will use corpus knowledge from this phase)")
         print(f"{'='*80}\n")
     
     except Exception as e:
         logger.error(f"Interactive engagement phase failed: {e}", exc_info=True)
-        metrics.end_phase("02_interactive_engagement")
+        metrics.end_phase("01_interactive_engagement")
         raise
 
 

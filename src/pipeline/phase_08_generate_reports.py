@@ -398,19 +398,19 @@ async def run_generate_reports(
             raise RuntimeError(f"Required phase '{phase}' not completed.")
     
     # Check if phase already completed
-    if state_manager.is_phase_completed("09_generate_reports") and not force_rerun:
+    if state_manager.is_phase_completed("08_generate_reports") and not force_rerun:
         logger.info("Report generation phase already completed. Use --force to rerun.")
         return
     
     # Initialize metrics
     metrics = AnalysisMetrics()
-    metrics.start_phase("09_generate_reports")
+    metrics.start_phase("08_generate_reports")
     
     print(f"\n{'='*80}")
-    print("PHASE 09: GENERATE REPORTS")
+    print("PHASE 08: GENERATE REPORTS")
     print(f"{'='*80}\n")
     
-    state_manager.mark_phase_started("09_generate_reports")
+    state_manager.mark_phase_started("08_generate_reports")
     
     try:
         # Load dependencies
@@ -476,10 +476,10 @@ async def run_generate_reports(
                 print(f"  ✓ Copied {filename}")
         
         # Update metrics
-        metrics.end_phase("09_generate_reports")
+        metrics.end_phase("08_generate_reports")
         
         # Save metrics
-        metrics_path = output_dir / "09_generate_reports_metrics.txt"
+        metrics_path = output_dir / "08_generate_reports_metrics.txt"
         with open(metrics_path, 'w', encoding='utf-8') as f:
             f.write(metrics.generate_report())
         
@@ -490,10 +490,10 @@ async def run_generate_reports(
             'report_files': reports_generated
         }
         
-        state_manager.mark_phase_completed("09_generate_reports", phase_data)
+        state_manager.mark_phase_completed("08_generate_reports", phase_data)
         
         print(f"\n{'='*80}")
-        print("PHASE 09 COMPLETE")
+        print("PHASE 08 COMPLETE")
         print(f"{'='*80}")
         print(f"Reports generated: {len(reports_generated)}")
         print(f"Reports directory: {reports_dir}")
@@ -501,13 +501,12 @@ async def run_generate_reports(
         print(f"  📊 Executive Summary: {reports_dir / 'EXECUTIVE_SUMMARY.md'}")
         print(f"  📋 Document Inventory: {reports_dir / 'document_inventory.csv'}")
         print(f"  🏷️  Entity Report: {reports_dir / 'entity_report.json'}")
-        print(f"\n{'='*80}")
-        print("🎉 ALL PIPELINE PHASES COMPLETE!")
+        print(f"\nNext phase: 09_conflict_detection.py (optional)")
         print(f"{'='*80}\n")
     
     except Exception as e:
         logger.error(f"Report generation phase failed: {e}", exc_info=True)
-        metrics.end_phase("09_generate_reports")
+        metrics.end_phase("08_generate_reports")
         raise
 
 

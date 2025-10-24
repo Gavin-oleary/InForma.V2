@@ -46,7 +46,22 @@ class PipelineStateManager:
     """
     Manages pipeline state persistence
     Allows resuming from checkpoints
+    Handles checkpoint invalidation when upstream phases change
     """
+    
+    # Phase dependency graph (downstream depends on upstream)
+    PHASE_DEPENDENCIES = {
+        "00_preprocessing": [],
+        "01_interactive_engagement": ["00_preprocessing"],
+        "02_schema_discovery": ["00_preprocessing", "01_interactive_engagement"],  # Schema can use interactive results
+        "03_baseline_extraction": ["00_preprocessing", "02_schema_discovery"],
+        "04_llm_enrichment": ["00_preprocessing", "03_baseline_extraction"],
+        "05_artifact_creation": ["04_llm_enrichment"],
+        "06_vector_population": ["05_artifact_creation"],  # Depends on artifact creation
+        "07_knowledge_graph": ["04_llm_enrichment"],
+        "08_generate_reports": ["04_llm_enrichment"],
+        "09_conflict_detection": ["04_llm_enrichment"]
+    }
     
     def __init__(self, output_dir: Path):
         self.output_dir = Path(output_dir)
@@ -82,6 +97,28 @@ class PipelineStateManager:
             
             self.state = PipelineState(**state_dict)
             logger.info(f"Loaded pipeline state: {len(self.state.phases_completed)} phases completed")
+            
+            # Check for legacy checkpoints
+            if self.detect_legacy_checkpoints():
+                print(f"\n{'='*80}")
+                print("⚠️  LEGACY CHECKPOINTS DETECTED")
+                print(f"{'='*80}")
+                print("This version uses new phase numbering:")
+                print("  • Phase 01: Interactive Engagement (was Phase 02)")
+                print("  • Phase 02: Schema Discovery (was Phase 01)")
+                print("  • Phase 07: Knowledge Graph (was Phase 08)")
+                print("  • Phase 08: Generate Reports (was Phase 09)")
+                print("  • Phase 09: Conflict Detection (was Phase 07)")
+                print("\nLegacy checkpoints may not be compatible.")
+                print("Recommendation: Start fresh with --force")
+                print(f"{'='*80}\n")
+                
+                response = input("Continue with old checkpoints? [y/N]: ").strip().lower()
+                if response != 'y':
+                    import sys
+                    print("\nExiting. Use --force to start fresh.")
+                    sys.exit(0)
+            
             return self.state
         
         except Exception as e:
@@ -145,6 +182,32 @@ class PipelineStateManager:
         
         return self.state.phase_data.get(phase_name)
     
+    def get_checkpoint_path(self, phase_num: str) -> Path:
+        """
+        Get checkpoint path for a phase
+        Phase-numbered checkpoints: 00_completed_checkpoint, 01_completed_checkpoint, etc.
+        Example: reports/checkpoints/00_completed_checkpoint.pkl
+        Example: reports/checkpoints/01_completed_checkpoint.pkl
+        """
+        return self.checkpoint_dir / f"{phase_num}_completed_checkpoint.pkl"
+    
+    def detect_legacy_checkpoints(self) -> bool:
+        """
+        Detect if old checkpoint format exists
+        Legacy names: documents, engagement, schema, documents_enriched, etc.
+        """
+        legacy_names = [
+            'documents', 'engagement', 'schema', 'documents_enriched',
+            'documents_with_baseline', 'corpus_knowledge', 'schema_discovery',
+            'artifact_manager', 'confidence_calculator'
+        ]
+        
+        for name in legacy_names:
+            if (self.checkpoint_dir / f"{name}.pkl").exists():
+                return True
+        
+        return False
+    
     def save_checkpoint(self, checkpoint_name: str, data: Any):
         """Save a checkpoint file"""
         
@@ -180,6 +243,110 @@ class PipelineStateManager:
             logger.error(f"Failed to load checkpoint {checkpoint_name}: {e}")
             return None
     
+    def invalidate_phase(self, phase_name: str):
+        """
+        Mark phase as incomplete and delete its checkpoint
+        Used when upstream phases are re-run, invalidating downstream results
+        """
+        if not self.state:
+            return
+        
+        # Remove from completed phases
+        if phase_name in self.state.phases_completed:
+            self.state.phases_completed.remove(phase_name)
+            logger.info(f"Phase invalidated: {phase_name}")
+        
+        # Remove phase data
+        if phase_name in self.state.phase_data:
+            del self.state.phase_data[phase_name]
+        
+        # Delete checkpoint file (try both old and new naming)
+        phase_num = phase_name.split('_')[0] if '_' in phase_name else phase_name
+        checkpoint_path = self.get_checkpoint_path(phase_num)
+        if checkpoint_path.exists():
+            checkpoint_path.unlink()
+            logger.info(f"Deleted checkpoint: {checkpoint_path.name}")
+        
+        self.save_state()
+    
+    def get_downstream_phases(self, phase_name: str) -> List[str]:
+        """
+        Get all phases that depend on the given phase (directly or indirectly).
+        
+        Args:
+            phase_name: Phase to check
+            
+        Returns:
+            List of downstream phase names
+        """
+        downstream = set()
+        
+        # Find all phases that depend on this one
+        for phase, dependencies in self.PHASE_DEPENDENCIES.items():
+            if phase_name in dependencies:
+                downstream.add(phase)
+                # Recursively find downstream phases
+                downstream.update(self.get_downstream_phases(phase))
+        
+        return sorted(list(downstream))
+    
+    def check_invalidation(self, phase_name: str) -> Dict[str, Any]:
+        """
+        Check if rerunning a phase will invalidate downstream checkpoints.
+        
+        Args:
+            phase_name: Phase that will be rerun
+            
+        Returns:
+            Dictionary with:
+                - will_invalidate: bool
+                - affected_phases: List[str] of phases that will be invalidated
+                - completed_affected: List[str] of affected phases that have checkpoints
+        """
+        if not self.state:
+            return {
+                'will_invalidate': False,
+                'affected_phases': [],
+                'completed_affected': []
+            }
+        
+        # Get all downstream phases
+        downstream = self.get_downstream_phases(phase_name)
+        
+        # Filter to only completed phases
+        completed_downstream = [
+            p for p in downstream 
+            if p in self.state.phases_completed
+        ]
+        
+        return {
+            'will_invalidate': len(completed_downstream) > 0,
+            'affected_phases': downstream,
+            'completed_affected': completed_downstream
+        }
+    
+    def invalidate_downstream(self, phase_name: str) -> List[str]:
+        """
+        Invalidate all downstream phases when a phase is rerun.
+        
+        Args:
+            phase_name: Phase that was rerun
+            
+        Returns:
+            List of invalidated phase names
+        """
+        invalidation_info = self.check_invalidation(phase_name)
+        invalidated = []
+        
+        for downstream_phase in invalidation_info['completed_affected']:
+            self.invalidate_phase(downstream_phase)
+            invalidated.append(downstream_phase)
+        
+        if invalidated:
+            logger.info(f"Invalidated {len(invalidated)} downstream phases due to {phase_name} rerun")
+        
+        return invalidated
+    
     def reset_pipeline(self, keep_artifacts: bool = False):
         """Reset pipeline state (for re-running from scratch)"""
         
@@ -207,15 +374,15 @@ class PipelineStateManager:
         
         all_phases = [
             "00_preprocessing",
-            "01_schema_discovery",
-            "02_interactive_engagement",
+            "01_interactive_engagement",     # SWAPPED: Was 02
+            "02_schema_discovery",           # SWAPPED: Was 01
             "03_baseline_extraction",
             "04_llm_enrichment",
             "05_artifact_creation",
-            "06_relationship_discovery",
-            "07_conflict_detection",
-            "08_knowledge_graph",
-            "09_generate_reports"
+            "06_vector_population",          # NEW: Populates PGPT VDB
+            "07_knowledge_graph",            # RENAMED: Was 08
+            "08_generate_reports",           # RENAMED: Was 09
+            "09_conflict_detection"          # RENAMED: Was 07
         ]
         
         if not self.state:

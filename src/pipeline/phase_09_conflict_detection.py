@@ -59,21 +59,21 @@ async def run_conflict_detection(
             raise RuntimeError(f"Required phase '{phase}' not completed.")
     
     # Check if phase already completed
-    if state_manager.is_phase_completed("07_conflict_detection") and not force_rerun:
+    if state_manager.is_phase_completed("09_conflict_detection") and not force_rerun:
         logger.info("Conflict detection phase already completed. Use --force to rerun.")
         return
     
     # Initialize metrics
     metrics = AnalysisMetrics()
-    metrics.start_phase("07_conflict_detection")
+    metrics.start_phase("09_conflict_detection")
     
     print(f"\n{'='*80}")
-    print("PHASE 07: CONFLICT DETECTION")
+    print("PHASE 09: CONFLICT DETECTION")
     print(f"{'='*80}")
     print(f"LLM-based detection: {'Enabled' if use_llm else 'Disabled'}")
     print()
     
-    state_manager.mark_phase_started("07_conflict_detection")
+    state_manager.mark_phase_started("09_conflict_detection")
     
     try:
         # Load dependencies
@@ -119,10 +119,10 @@ async def run_conflict_detection(
         
         # Update metrics
         metrics.conflicts_detected = len(conflicts)
-        metrics.end_phase("07_conflict_detection")
+        metrics.end_phase("09_conflict_detection")
         
         # Save metrics
-        metrics_path = output_dir / "07_conflict_detection_metrics.txt"
+        metrics_path = output_dir / "09_conflict_detection_metrics.txt"
         with open(metrics_path, 'w', encoding='utf-8') as f:
             f.write(metrics.generate_report())
         
@@ -139,10 +139,10 @@ async def run_conflict_detection(
             'report_path': str(report_path)
         }
         
-        state_manager.mark_phase_completed("07_conflict_detection", phase_data)
+        state_manager.mark_phase_completed("09_conflict_detection", phase_data)
         
         print(f"\n{'='*80}")
-        print("PHASE 07 COMPLETE")
+        print("PHASE 09 COMPLETE")
         print(f"{'='*80}")
         print(f"Conflicts detected: {len(conflicts)}")
         print(f"  High severity: {conflict_report['by_severity'].get('high', 0)}")
@@ -151,12 +151,13 @@ async def run_conflict_detection(
         print(f"\nReports saved to:")
         print(f"  JSON: {report_path}")
         print(f"  Markdown: {markdown_path}")
-        print(f"\nNext phase: 08_knowledge_graph.py")
+        print(f"\n{'='*80}")
+        print("🎉 ALL PIPELINE PHASES COMPLETE!")
         print(f"{'='*80}\n")
     
     except Exception as e:
         logger.error(f"Conflict detection phase failed: {e}", exc_info=True)
-        metrics.end_phase("07_conflict_detection")
+        metrics.end_phase("09_conflict_detection")
         raise
 
 

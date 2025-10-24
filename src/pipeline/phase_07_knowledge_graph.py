@@ -352,19 +352,19 @@ async def run_knowledge_graph(
             raise RuntimeError(f"Required phase '{phase}' not completed.")
     
     # Check if phase already completed
-    if state_manager.is_phase_completed("08_knowledge_graph") and not force_rerun:
+    if state_manager.is_phase_completed("07_knowledge_graph") and not force_rerun:
         logger.info("Knowledge graph phase already completed. Use --force to rerun.")
         return
     
     # Initialize metrics
     metrics = AnalysisMetrics()
-    metrics.start_phase("08_knowledge_graph")
+    metrics.start_phase("07_knowledge_graph")
     
     print(f"\n{'='*80}")
-    print("PHASE 08: KNOWLEDGE GRAPH CONSTRUCTION")
+    print("PHASE 07: KNOWLEDGE GRAPH CONSTRUCTION")
     print(f"{'='*80}\n")
     
-    state_manager.mark_phase_started("08_knowledge_graph")
+    state_manager.mark_phase_started("07_knowledge_graph")
     
     try:
         # Load dependencies
@@ -421,10 +421,10 @@ async def run_knowledge_graph(
         graph_data = await build_knowledge_graph(analyzer, output_dir)
         
         # Update metrics
-        metrics.end_phase("08_knowledge_graph")
+        metrics.end_phase("07_knowledge_graph")
         
         # Save metrics
-        metrics_path = output_dir / "08_knowledge_graph_metrics.txt"
+        metrics_path = output_dir / "07_knowledge_graph_metrics.txt"
         with open(metrics_path, 'w', encoding='utf-8') as f:
             f.write(metrics.generate_report())
         
@@ -438,10 +438,10 @@ async def run_knowledge_graph(
             'statement_count': graph_data['statement_count']
         }
         
-        state_manager.mark_phase_completed("08_knowledge_graph", phase_data)
+        state_manager.mark_phase_completed("07_knowledge_graph", phase_data)
         
         print(f"\n{'='*80}")
-        print("PHASE 08 COMPLETE")
+        print("PHASE 07 COMPLETE")
         print(f"{'='*80}")
         print(f"Document nodes: {graph_data['document_nodes']}")
         print(f"Entity nodes: {graph_data['entity_nodes']}")
@@ -454,12 +454,12 @@ async def run_knowledge_graph(
         print(f"  1. Start Neo4j Desktop or Server")
         print(f"  2. Run: bash {output_dir / 'import_to_neo4j.sh'}")
         print(f"  3. Or: cypher-shell < {output_dir / 'knowledge_graph.cypher'}")
-        print(f"\nNext phase: 09_generate_reports.py")
+        print(f"\nNext phase: 08_generate_reports.py")
         print(f"{'='*80}\n")
     
     except Exception as e:
         logger.error(f"Knowledge graph phase failed: {e}", exc_info=True)
-        metrics.end_phase("08_knowledge_graph")
+        metrics.end_phase("07_knowledge_graph")
         raise
 
 
