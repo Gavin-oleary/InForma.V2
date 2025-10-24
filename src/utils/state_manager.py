@@ -82,6 +82,28 @@ class PipelineStateManager:
             
             self.state = PipelineState(**state_dict)
             logger.info(f"Loaded pipeline state: {len(self.state.phases_completed)} phases completed")
+            
+            # Check for legacy checkpoints
+            if self.detect_legacy_checkpoints():
+                print(f"\n{'='*80}")
+                print("⚠️  LEGACY CHECKPOINTS DETECTED")
+                print(f"{'='*80}")
+                print("This version uses new phase numbering:")
+                print("  • Phase 01: Interactive Engagement (was Phase 02)")
+                print("  • Phase 02: Schema Discovery (was Phase 01)")
+                print("  • Phase 07: Knowledge Graph (was Phase 08)")
+                print("  • Phase 08: Generate Reports (was Phase 09)")
+                print("  • Phase 09: Conflict Detection (was Phase 07)")
+                print("\nLegacy checkpoints may not be compatible.")
+                print("Recommendation: Start fresh with --force")
+                print(f"{'='*80}\n")
+                
+                response = input("Continue with old checkpoints? [y/N]: ").strip().lower()
+                if response != 'y':
+                    import sys
+                    print("\nExiting. Use --force to start fresh.")
+                    sys.exit(0)
+            
             return self.state
         
         except Exception as e:
@@ -145,6 +167,32 @@ class PipelineStateManager:
         
         return self.state.phase_data.get(phase_name)
     
+    def get_checkpoint_path(self, phase_num: str) -> Path:
+        """
+        Get checkpoint path for a phase
+        Phase-numbered checkpoints: 00_completed_checkpoint, 01_completed_checkpoint, etc.
+        Example: reports/checkpoints/00_completed_checkpoint.pkl
+        Example: reports/checkpoints/01_completed_checkpoint.pkl
+        """
+        return self.checkpoint_dir / f"{phase_num}_completed_checkpoint.pkl"
+    
+    def detect_legacy_checkpoints(self) -> bool:
+        """
+        Detect if old checkpoint format exists
+        Legacy names: documents, engagement, schema, documents_enriched, etc.
+        """
+        legacy_names = [
+            'documents', 'engagement', 'schema', 'documents_enriched',
+            'documents_with_baseline', 'corpus_knowledge', 'schema_discovery',
+            'artifact_manager', 'confidence_calculator'
+        ]
+        
+        for name in legacy_names:
+            if (self.checkpoint_dir / f"{name}.pkl").exists():
+                return True
+        
+        return False
+    
     def save_checkpoint(self, checkpoint_name: str, data: Any):
         """Save a checkpoint file"""
         
@@ -180,6 +228,32 @@ class PipelineStateManager:
             logger.error(f"Failed to load checkpoint {checkpoint_name}: {e}")
             return None
     
+    def invalidate_phase(self, phase_name: str):
+        """
+        Mark phase as incomplete and delete its checkpoint
+        Used when upstream phases are re-run, invalidating downstream results
+        """
+        if not self.state:
+            return
+        
+        # Remove from completed phases
+        if phase_name in self.state.phases_completed:
+            self.state.phases_completed.remove(phase_name)
+            logger.info(f"Phase invalidated: {phase_name}")
+        
+        # Remove phase data
+        if phase_name in self.state.phase_data:
+            del self.state.phase_data[phase_name]
+        
+        # Delete checkpoint file (try both old and new naming)
+        phase_num = phase_name.split('_')[0] if '_' in phase_name else phase_name
+        checkpoint_path = self.get_checkpoint_path(phase_num)
+        if checkpoint_path.exists():
+            checkpoint_path.unlink()
+            logger.info(f"Deleted checkpoint: {checkpoint_path.name}")
+        
+        self.save_state()
+    
     def reset_pipeline(self, keep_artifacts: bool = False):
         """Reset pipeline state (for re-running from scratch)"""
         
@@ -207,15 +281,15 @@ class PipelineStateManager:
         
         all_phases = [
             "00_preprocessing",
-            "01_schema_discovery",
-            "02_interactive_engagement",
+            "01_interactive_engagement",     # SWAPPED: Was 02
+            "02_schema_discovery",           # SWAPPED: Was 01
             "03_baseline_extraction",
             "04_llm_enrichment",
             "05_artifact_creation",
-            "06_relationship_discovery",
-            "07_conflict_detection",
-            "08_knowledge_graph",
-            "09_generate_reports"
+            "06_vector_population",          # NEW: Populates PGPT VDB
+            "07_knowledge_graph",            # RENAMED: Was 08
+            "08_generate_reports",           # RENAMED: Was 09
+            "09_conflict_detection"          # RENAMED: Was 07
         ]
         
         if not self.state:

@@ -1,16 +1,28 @@
 """
-Pipeline Orchestrator
+Pipeline Orchestrator v2.0
 Runs all pipeline phases in sequence or individual phases on demand
+
+Phase Order:
+    00: Preprocessing
+    01: Interactive Engagement (NEW: Moved before schema)
+    02: Schema Discovery
+    03: Baseline Extraction
+    04: LLM Enrichment
+    05: Artifact Creation
+    06: Vector Population
+    07: Knowledge Graph (RENAMED: Was 08)
+    08: Generate Reports (RENAMED: Was 09)
+    09: Conflict Detection (RENAMED: Was 07)
 
 Usage:
     # Run all phases
     python run_pipeline.py --source path/to/documents
     
-    # Run phases up to phase 02
-    python run_pipeline.py --source path/to/documents --stop-after phase_02_interactive_engagement
+    # Run phases up to phase 02 (schema discovery)
+    python run_pipeline.py --source path/to/documents --stop-after phase_02_schema_discovery
     
     # Run specific phase
-    python run_pipeline.py --source path/to/documents --phase 03_baseline_extraction
+    python run_pipeline.py --source path/to/documents --phase phase_03_baseline_extraction
     
     # Resume from checkpoint
     python run_pipeline.py --source path/to/documents --resume
@@ -18,8 +30,8 @@ Usage:
     # Force rerun all
     python run_pipeline.py --source path/to/documents --force-all
     
-    # Apply clarifications to phase 02
-    python run_pipeline.py --source path/to/documents --phase phase_02_interactive_engagement --clarifications path/to/clarification_questions.json
+    # Apply clarifications to phase 01 (interactive engagement)
+    python run_pipeline.py --source path/to/documents --phase phase_01_interactive_engagement --clarifications path/to/clarification_questions.json
 """
 
 import asyncio
@@ -47,15 +59,15 @@ logger = logging.getLogger(__name__)
 
 PHASES = [
     ("phase_00_preprocessing", "run_preprocessing"),
-    ("phase_02_interactive_engagement", "run_interactive_engagement"),  # Moved before schema discovery
-    ("phase_01_schema_discovery", "run_schema_discovery"),
+    ("phase_01_interactive_engagement", "run_interactive_engagement"),  # SWAPPED: Interactive before schema
+    ("phase_02_schema_discovery", "run_schema_discovery"),              # SWAPPED: Schema after interactive
     ("phase_03_baseline_extraction", "run_baseline_extraction"),
     ("phase_04_llm_enrichment", "run_llm_enrichment"),
     ("phase_05_artifact_creation", "run_artifact_creation"),
-    ("phase_06_vector_population", "run_vector_population"),  # NEW: Populate vector DB for PGPT
-    ("phase_07_conflict_detection", "run_conflict_detection"),
-    ("phase_08_knowledge_graph", "run_knowledge_graph"),
-    ("phase_09_generate_reports", "run_generate_reports"),
+    ("phase_06_vector_population", "run_vector_population"),            # Populate vector DB for PGPT
+    ("phase_07_knowledge_graph", "run_knowledge_graph"),                # RENAMED: Was phase_08
+    ("phase_08_generate_reports", "run_generate_reports"),              # RENAMED: Was phase_09
+    ("phase_09_conflict_detection", "run_conflict_detection"),          # RENAMED: Was phase_07
 ]
 
 
@@ -164,7 +176,7 @@ async def run_all_phases(
             kwargs['chunk_size'] = config.get('chunk_size', 1000)
             kwargs['chunk_overlap'] = config.get('chunk_overlap', 200)
         
-        elif phase_module == "phase_07_conflict_detection":
+        elif phase_module == "phase_09_conflict_detection":
             kwargs['use_llm'] = config.get('conflict_use_llm', True)
         
         # Run phase
@@ -276,8 +288,8 @@ Examples:
   # Run all phases
   python run_pipeline.py --source C:/path/to/documents
   
-  # Run phases up to phase 02 only
-  python run_pipeline.py --source C:/path/to/documents --stop-after phase_02_interactive_engagement
+  # Run phases up to phase 02 only (schema discovery)
+  python run_pipeline.py --source C:/path/to/documents --stop-after phase_02_schema_discovery
   
   # Resume from checkpoint
   python run_pipeline.py --source C:/path/to/documents --resume
@@ -288,20 +300,20 @@ Examples:
   # Force rerun all phases
   python run_pipeline.py --source C:/path/to/documents --force-all
   
-  # Apply clarifications to phase 02
-  python run_pipeline.py --source C:/path/to/documents --phase phase_02_interactive_engagement --clarifications output/clarification_questions.json
+  # Apply clarifications to phase 01 (interactive engagement)
+  python run_pipeline.py --source C:/path/to/documents --phase phase_01_interactive_engagement --clarifications output/clarification_questions.json
 
 Available phases (in execution order):
   phase_00_preprocessing
-  phase_02_interactive_engagement
-  phase_01_schema_discovery
+  phase_01_interactive_engagement  (SWAPPED: Now before schema discovery)
+  phase_02_schema_discovery        (SWAPPED: Now after interactive engagement)
   phase_03_baseline_extraction
   phase_04_llm_enrichment
   phase_05_artifact_creation
-  phase_06_vector_population       (NEW: Populates PGPT vector database)
-  phase_07_conflict_detection
-  phase_08_knowledge_graph
-  phase_09_generate_reports
+  phase_06_vector_population       (Populates PGPT vector database)
+  phase_07_knowledge_graph         (RENAMED: Was phase_08)
+  phase_08_generate_reports        (RENAMED: Was phase_09)
+  phase_09_conflict_detection      (RENAMED: Was phase_07)
         """
     )
     
@@ -362,12 +374,12 @@ Available phases (in execution order):
     
     parser.add_argument(
         "--clarifications",
-        help="Path to clarifications JSON file (for phase 02_interactive_engagement)"
+        help="Path to clarifications JSON file (for phase 01_interactive_engagement)"
     )
     
     parser.add_argument(
         "--stop-after",
-        help="Stop pipeline after specified phase (e.g., phase_02_interactive_engagement or 02_interactive_engagement)"
+        help="Stop pipeline after specified phase (e.g., phase_02_schema_discovery or 02_schema_discovery)"
     )
     
     args = parser.parse_args()
@@ -384,8 +396,8 @@ Available phases (in execution order):
     if args.phase:
         # Run single phase
         phase_kwargs = {}
-        # Add clarifications_file for phase 02
-        if args.phase in ['02_interactive_engagement', 'phase_02_interactive_engagement']:
+        # Add clarifications_file for phase 01 (interactive engagement)
+        if args.phase in ['01_interactive_engagement', 'phase_01_interactive_engagement']:
             phase_kwargs['clarifications_file'] = args.clarifications
         
         success = asyncio.run(run_single_phase(
