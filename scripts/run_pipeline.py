@@ -153,6 +153,28 @@ async def run_all_phases(
         # Use force_all for consistency with both --force and --force-all
         force_rerun = force_all
         
+        # INVALIDATION CHECK: Warn if rerunning will invalidate downstream phases
+        if force_rerun and state_manager.is_phase_completed(phase_module):
+            # Check for invalidation
+            invalidation_info = state_manager.check_invalidation(phase_module)
+            
+            if invalidation_info['will_invalidate']:
+                # Warn user about invalidation
+                choice = UserPrompts.warn_invalidation(
+                    phase_name=phase_module,
+                    affected_phases=invalidation_info['completed_affected'],
+                    non_interactive=non_interactive
+                )
+                
+                if choice == 'cancel':
+                    print("\n❌ Pipeline cancelled to preserve checkpoints.")
+                    print("   To proceed anyway, rerun with --force-all\n")
+                    return False
+                
+                # User approved - invalidate downstream phases
+                invalidated = state_manager.invalidate_downstream(phase_module)
+                UserPrompts.display_invalidation_summary(invalidated)
+        
         # Build kwargs for phase
         kwargs = {
             'output_directory': str(output_dir),
@@ -291,6 +313,33 @@ async def run_single_phase(
     # Setup output directory
     if output_directory is None:
         output_directory = Path(source_directory) / "analysis_output"
+    
+    output_dir = Path(output_directory)
+    output_dir.mkdir(exist_ok=True, parents=True)
+    
+    # Check for invalidation if forcing rerun
+    if force:
+        state_manager = PipelineStateManager(output_dir)
+        state = state_manager.load_state()
+        
+        if state and state_manager.is_phase_completed(phase_module):
+            invalidation_info = state_manager.check_invalidation(phase_module)
+            
+            if invalidation_info['will_invalidate']:
+                # Warn user about invalidation
+                choice = UserPrompts.warn_invalidation(
+                    phase_name=phase_module,
+                    affected_phases=invalidation_info['completed_affected'],
+                    non_interactive=False  # Single phase runs are always interactive
+                )
+                
+                if choice == 'cancel':
+                    print("\n❌ Phase cancelled to preserve checkpoints.\n")
+                    return False
+                
+                # User approved - invalidate downstream phases
+                invalidated = state_manager.invalidate_downstream(phase_module)
+                UserPrompts.display_invalidation_summary(invalidated)
     
     # Build kwargs
     kwargs = {
