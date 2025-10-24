@@ -1,0 +1,86 @@
+
+================================================================================
+ANALYSIS METRICS REPORT
+================================================================================
+Generated: 2025-10-23 12:23:05
+
+OVERALL PERFORMANCE
+-------------------
+Total Processing Time: 0.0s (0.0 min)
+Documents Processed: 0
+Documents Failed: 0
+Success Rate: 0.0%
+
+PHASE TIMINGS
+-------------
+  04_llm_enrichment.................................   2947.4s (  0.0%)
+
+LLM USAGE & COSTS
+-----------------
+Total API Calls: 158
+  Batched Calls: 158 ✓
+  Single-Doc Calls: 0 ✓
+Tokens Consumed:
+  Input Tokens: 863,204
+  Output Tokens: 175,185
+  Total Tokens: 1,038,389
+Estimated Cost: $5.22
+Failures: 0
+Timeouts: 0
+
+ENTITY EXTRACTION
+-----------------
+Total Entities: 12302
+Avg per Document: 7.8
+Avg Confidence: 0.000
+High Confidence Ratio: 0.0%
+Extraction Coverage: 0.0%
+
+Documents with LLM Enrichment: 1518 (0.0%)
+Documents Baseline Only: 59
+
+Extraction Methods Used:
+
+CONFLICT DETECTION
+------------------
+Total Conflicts: 0
+
+By Severity:
+  High................      0
+  Medium..............      0
+  Low.................      0
+
+By Type:
+
+RELATIONSHIPS
+-------------
+Total Relationships: 0
+
+By Type:
+
+CORPUS KNOWLEDGE ARTIFACTS
+--------------------------
+Artifacts Created: 0
+
+Schema Iterations: 0
+Taxonomy Terms: 0
+
+INTERACTIVE ENGAGEMENT
+----------------------
+Clarification Questions Asked: 0
+User Responses Received: 0
+
+================================================================================
+EFFICIENCY METRICS
+================================================================================
+LLM Batch Efficiency: 100.0% (Target: 100%)
+Cost per Document: $0.0000
+Avg Processing Time/Doc: 0.00s
+
+QUALITY INDICATORS
+------------------
+Extraction Coverage: 0.0% (Target: >95%)
+High Confidence Ratio: 0.0% (Target: >80%)
+Fallback Rate: 0.0% (Lower is better)
+
+================================================================================

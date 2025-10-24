@@ -1,0 +1,92 @@
+# Example Configuration for Document Analysis Pipeline
+# Copy this file to 'local.yaml' and customize for your environment
+
+# Source Configuration
+source:
+  directory: "/path/to/your/documents"  # REQUIRED: Change this to your document directory
+  supported_formats:
+    - pdf
+    - docx
+    - xlsx
+    - csv
+    - txt
+    - md
+  recursive: true
+  exclude_patterns:
+    - "*.tmp"
+    - "~$*"
+    - ".git/*"
+
+# LLM Configuration
+llm:
+  primary_provider: "claude"  # claude, openai, or azure
+  model:
+    claude: "claude-sonnet-4-5-20250929"
+    openai: "gpt-4-turbo-preview"
+    azure: "gpt-4"  # Your Azure deployment model
+  api_keys:
+    claude: ${ANTHROPIC_API_KEY}  # Set in .env file
+    openai: ${OPENAI_API_KEY}      # Set in .env file
+    azure: ${AZURE_OPENAI_API_KEY} # Set in .env file
+  azure:
+    endpoint: ${AZURE_OPENAI_ENDPOINT}      # https://your-resource.openai.azure.com/
+    deployment: ${AZURE_OPENAI_DEPLOYMENT}  # Your deployment name
+    api_version: "2024-02-15-preview"
+  max_retries: 3
+  timeout: 60
+
+# Processing Configuration
+processing:
+  batch_size: 10        # Documents per batch
+  max_workers: 5        # Parallel workers
+  chunk_size: 2000      # Characters per chunk
+  chunk_overlap: 200    # Overlap between chunks
+
+# Neo4j Configuration
+neo4j:
+  uri: ${NEO4J_URI}           # bolt://localhost:7687
+  username: ${NEO4J_USERNAME} # neo4j
+  password: ${NEO4J_PASSWORD} # Set in .env
+  database: ${NEO4J_DATABASE} # neo4j
+  batch_size: 1000
+
+# Vector Database - PostgreSQL + pgvector
+vector_db:
+  enabled: true
+  provider: "pgvector"
+  host: ${PGVECTOR_HOST}       # localhost
+  port: ${PGVECTOR_PORT}       # 5432
+  database: ${PGVECTOR_DATABASE}
+  username: ${PGVECTOR_USERNAME}
+  password: ${PGVECTOR_PASSWORD}
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+  table_name: "document_embeddings"
+
+# Pipeline Configuration
+pipeline:
+  schema_discovery:
+    sample_size: 50  # Start small for testing, increase for production
+    
+  llm_enrichment:
+    batch_size: 10
+    max_batches: 20  # Limit for cost control during testing (null = unlimited)
+    
+  conflict_detection:
+    enable_rule_based: true
+    enable_pattern_based: true
+    enable_llm_based: true  # Set to false to save costs
+    max_pairs_to_analyze: 500
+
+  checkpointing:
+    enabled: true
+    directory: "checkpoints"
+    save_after_each_phase: true
+
+# Performance
+performance:
+  enable_metrics: true
+  track_llm_usage: true
+  track_costs: true
+  metrics_file: "performance_metrics.json"
+

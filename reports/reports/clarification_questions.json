@@ -1,0 +1,96 @@
+{
+  "instructions": "INITIAL CLARIFICATION QUESTIONS\n\nThe LLM has analyzed your document corpus and generated clarification questions.\n\nINSTRUCTIONS:\n1. Fill in the 'answer' field for questions you can answer\n2. Leave 'answer' as null for questions you cannot answer\n3. Save this file\n4. Re-run with: --phase phase_02_interactive_engagement --clarifications <this_file>\n\nThe LLM may ask follow-up questions based on your answers.",
+  "summary": {
+    "total_questions": 5,
+    "answered": 0,
+    "unanswered": 5,
+    "iteration": 1
+  },
+  "unanswered_questions": [
+    {
+      "id": "Q001",
+      "question": "What is the primary use case for analyzing these documents?",
+      "context": "The corpus contains mixed document types (HR forms, safety procedures, quality control). Understanding the goal helps prioritize which entities to extract.",
+      "importance": "critical",
+      "category": "purpose",
+      "suggested_answers": [
+        "Compliance tracking",
+        "Process automation",
+        "Document search/retrieval",
+        "Audit preparation",
+        "Other"
+      ],
+      "answer": null,
+      "answered": false
+    },
+    {
+      "id": "Q002",
+      "question": "Are you primarily interested in form structure/fields or the data that would be filled into these forms?",
+      "context": "Many documents appear to be blank forms with field labels rather than completed forms with data.",
+      "importance": "high",
+      "category": "content_focus",
+      "suggested_answers": [
+        "Form structure and field definitions",
+        "Actual filled-in data values",
+        "Both equally",
+        "Other"
+      ],
+      "answer": null,
+      "answered": false
+    },
+    {
+      "id": "Q003",
+      "question": "Should the analysis focus on specific operational areas?",
+      "context": "Documents span multiple departments: HR (PTO requests), Quality (FAIR reports), Safety (mishap reports), Engineering (drawing checklists).",
+      "importance": "medium",
+      "category": "scope",
+      "suggested_answers": [
+        "All areas equally",
+        "Safety and compliance only",
+        "HR and administrative",
+        "Quality and engineering",
+        "Other"
+      ],
+      "answer": null,
+      "answered": false
+    },
+    {
+      "id": "Q004",
+      "question": "Are there specific regulatory or compliance standards these documents must adhere to?",
+      "context": "References to AS9102 aerospace standards and DoD requirements suggest regulatory compliance is important.",
+      "importance": "medium",
+      "category": "compliance",
+      "suggested_answers": [
+        "AS9102 aerospace standards",
+        "DoD/military standards",
+        "ISO quality standards",
+        "Internal company standards only",
+        "Other"
+      ],
+      "answer": null,
+      "answered": false
+    },
+    {
+      "id": "Q005",
+      "question": "What level of detail is needed for form field extraction?",
+      "context": "Forms contain various field types (dates, signatures, checkboxes, text areas) with different validation requirements.",
+      "importance": "medium",
+      "category": "granularity",
+      "suggested_answers": [
+        "Field names and types only",
+        "Full field specifications including validation rules",
+        "Relationships between fields",
+        "All of the above",
+        "Other"
+      ],
+      "answer": null,
+      "answered": false
+    }
+  ],
+  "answered_questions": [],
+  "corpus_knowledge": {
+    "purpose": "Internal corporate document management system for aerospace/defense manufacturing operations, containing forms, procedures, and compliance documentation",
+    "domain": "Aerospace/Defense Manufacturing",
+    "confidence": 0.85
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "overall_score": 0.48809765377298664,
+  "dimensions": {
+    "completeness": {
+      "score": 0.9769181991122384,
+      "details": {
+        "docs_with_department": 1517,
+        "docs_with_type": 1525,
+        "docs_with_entities": 1570
+      }
+    },
+    "consistency": {
+      "score": 0.0,
+      "details": {
+        "pattern_adherence": 0.0,
+        "identified_patterns": 4
+      }
+    },
+    "connectivity": {
+      "score": 0.0,
+      "details": {
+        "connected_documents": 0,
+        "isolated_documents": 1577
+      }
+    },
+    "richness": {
+      "score": 0.7800887761572606,
+      "details": {
+        "avg_entities_per_doc": 7.800887761572606,
+        "total_entities": 12302
+      }
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "category": "connectivity",
+      "description": "Low document connectivity - many isolated documents",
+      "affected_docs": 1577
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "category": "relationship_discovery",
+      "action": "Enhance cross-reference extraction and similarity matching",
+      "expected_improvement": "15-25% increase in connectivity"
+    }
+  ],
+  "generated_at": "2025-10-23T12:23:06.117476"
+}

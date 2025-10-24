@@ -1,0 +1,453 @@
+{
+  "root_concepts": [
+    "Document",
+    "Entity",
+    "Relationship"
+  ],
+  "concept_tree": {
+    "Document": [
+      "Form",
+      "Manual",
+      "WorkInstruction",
+      "Procedure",
+      "Checklist",
+      "Policy",
+      "Tag",
+      "Spreadsheet"
+    ],
+    "Entity": [
+      "Person",
+      "Role",
+      "Department",
+      "Document",
+      "Equipment",
+      "Process",
+      "Standard",
+      "Requirement",
+      "Location",
+      "Date",
+      "Program",
+      "Contract",
+      "Training",
+      "Employee",
+      "Organization"
+    ],
+    "Organization": [
+      "DefenseSystems",
+      "HumanResources",
+      "QualityAssurance",
+      "Operations",
+      "Engineering",
+      "AdvancedWeaponsBU"
+    ],
+    "Relationship": [
+      "REFERENCES",
+      "RELATED_TO",
+      "SUPERSEDES",
+      "GOVERNS",
+      "IMPLEMENTS"
+    ]
+  },
+  "concept_properties": {
+    "Form": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Form",
+          "DSF",
+          "Request",
+          "Evaluation"
+        ],
+        "filename_patterns": [
+          "*-DSF.*",
+          "F*-*-DSF.*",
+          "LC-*-F*.*"
+        ],
+        "confidence_weights": {
+          "Form": 0.9,
+          "DSF": 0.95,
+          "Request": 0.7,
+          "Evaluation": 0.8
+        }
+      }
+    },
+    "Manual": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Manual",
+          "MPM",
+          "Management Processes Manual"
+        ],
+        "filename_patterns": [
+          "*-M.*",
+          "*M.*"
+        ],
+        "confidence_weights": {
+          "Manual": 0.95,
+          "MPM": 0.9,
+          "Management Processes Manual": 0.95
+        }
+      }
+    },
+    "WorkInstruction": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Work Instruction",
+          "WI",
+          "Instruction"
+        ],
+        "filename_patterns": [
+          "*-W.*",
+          "*-ABLW.*"
+        ],
+        "confidence_weights": {
+          "Work Instruction": 0.95,
+          "WI": 0.8,
+          "Instruction": 0.7
+        }
+      }
+    },
+    "Procedure": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Procedure",
+          "OP",
+          "Operating Procedure"
+        ],
+        "filename_patterns": [
+          "*-OP.*",
+          "LC-*.*"
+        ],
+        "confidence_weights": {
+          "Procedure": 0.9,
+          "OP": 0.85,
+          "Operating Procedure": 0.9
+        }
+      }
+    },
+    "Checklist": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Check List",
+          "Checklist",
+          "Drawing Check List"
+        ],
+        "filename_patterns": [
+          "ASIC-E-*.*"
+        ],
+        "confidence_weights": {
+          "Check List": 0.9,
+          "Checklist": 0.9,
+          "Drawing Check List": 0.95
+        }
+      }
+    },
+    "Policy": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Policy",
+          "Quality Policy"
+        ],
+        "filename_patterns": [
+          "A-*.*"
+        ],
+        "confidence_weights": {
+          "Policy": 0.9,
+          "Quality Policy": 0.95
+        }
+      }
+    },
+    "Tag": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Tag",
+          "Warning",
+          "Cease Operations"
+        ],
+        "filename_patterns": [
+          "*TAG*",
+          "LC-M-*.*"
+        ],
+        "confidence_weights": {
+          "Tag": 0.9,
+          "Warning": 0.8,
+          "Cease Operations": 0.95
+        }
+      }
+    },
+    "Spreadsheet": {
+      "parent": "Document",
+      "type": "document_type",
+      "properties": {
+        "keywords": [
+          "Turtle Diagram",
+          "Audit",
+          "Storage"
+        ],
+        "filename_patterns": [
+          "*.xlsx",
+          "*.xls"
+        ],
+        "confidence_weights": {
+          "Turtle Diagram": 0.8,
+          "Audit": 0.7,
+          "Storage": 0.6
+        }
+      }
+    },
+    "Person": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Role": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Department": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Document": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Equipment": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Process": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Standard": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Requirement": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Location": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Date": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Program": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Contract": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Training": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "Employee": {
+      "parent": "Entity",
+      "type": "entity_type"
+    },
+    "DefenseSystems": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "Defense Systems",
+          "NGDS",
+          "Northrop Grumman Defense Systems",
+          "DS"
+        ],
+        "confidence_weights": {
+          "Defense Systems": 0.95,
+          "NGDS": 0.9,
+          "Northrop Grumman Defense Systems": 0.95,
+          "DS": 0.7
+        },
+        "description": "Primary defense systems sector of Northrop Grumman"
+      }
+    },
+    "HumanResources": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "HR",
+          "Human Resources",
+          "HR Representative",
+          "HRSCDMS"
+        ],
+        "confidence_weights": {
+          "HR": 0.85,
+          "Human Resources": 0.95,
+          "HR Representative": 0.9,
+          "HRSCDMS": 0.8
+        },
+        "description": "Human resources department handling employee relations and benefits"
+      }
+    },
+    "QualityAssurance": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "QA",
+          "Quality",
+          "Mission Assurance",
+          "MA"
+        ],
+        "confidence_weights": {
+          "QA": 0.9,
+          "Quality": 0.8,
+          "Mission Assurance": 0.85,
+          "MA": 0.7
+        },
+        "description": "Quality assurance and mission assurance functions"
+      }
+    },
+    "Operations": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "Operations",
+          "Manufacturing",
+          "Production",
+          "Logistics"
+        ],
+        "confidence_weights": {
+          "Operations": 0.9,
+          "Manufacturing": 0.85,
+          "Production": 0.8,
+          "Logistics": 0.75
+        },
+        "description": "Manufacturing and operational functions"
+      }
+    },
+    "Engineering": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "Engineering",
+          "Mechanical Engineering",
+          "Design"
+        ],
+        "confidence_weights": {
+          "Engineering": 0.9,
+          "Mechanical Engineering": 0.85,
+          "Design": 0.7
+        },
+        "description": "Engineering design and development functions"
+      }
+    },
+    "AdvancedWeaponsBU": {
+      "parent": "Organization",
+      "type": "department",
+      "properties": {
+        "keywords": [
+          "Advanced Weapons BU",
+          "Advanced Weapons",
+          "Weapons"
+        ],
+        "confidence_weights": {
+          "Advanced Weapons BU": 0.95,
+          "Advanced Weapons": 0.8,
+          "Weapons": 0.6
+        },
+        "description": "Advanced weapons business unit"
+      }
+    }
+  },
+  "relationship_hierarchy": {
+    "REFERENCES": {
+      "indicators": [
+        "see document",
+        "refer to",
+        "reference:",
+        "as specified in"
+      ],
+      "confidence_threshold": 0.9,
+      "direction": "directional"
+    },
+    "RELATED_TO": {
+      "indicators": [
+        "related to",
+        "associated with",
+        "in conjunction with"
+      ],
+      "confidence_threshold": 0.7,
+      "direction": "bidirectional"
+    },
+    "SUPERSEDES": {
+      "indicators": [
+        "supersedes",
+        "replaces",
+        "obsoletes",
+        "revision of"
+      ],
+      "confidence_threshold": 0.95,
+      "direction": "directional"
+    },
+    "GOVERNS": {
+      "indicators": [
+        "shall comply with",
+        "governed by",
+        "in accordance with",
+        "per"
+      ],
+      "confidence_threshold": 0.85,
+      "direction": "directional"
+    },
+    "IMPLEMENTS": {
+      "indicators": [
+        "implements",
+        "implementation of",
+        "based on"
+      ],
+      "confidence_threshold": 0.8,
+      "direction": "directional"
+    }
+  },
+  "inference_rules": [
+    {
+      "rule": "transitive_reference",
+      "description": "If A REFERENCES B and B REFERENCES C, then A indirectly references C",
+      "relationships": [
+        "REFERENCES"
+      ]
+    },
+    {
+      "rule": "governance_hierarchy",
+      "description": "If A GOVERNS B and B GOVERNS C, then A governs C",
+      "relationships": [
+        "GOVERNS"
+      ]
+    },
+    {
+      "rule": "implementation_chain",
+      "description": "If A IMPLEMENTS B and B is governed by C, then A must comply with C",
+      "relationships": [
+        "IMPLEMENTS",
+        "GOVERNS"
+      ]
+    }
+  ],
+  "validation_rules": []
+}

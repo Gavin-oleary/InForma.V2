@@ -1,0 +1,31 @@
+# LLM Providers
+anthropic>=0.21.0
+openai>=1.12.0
+
+# Document Processing
+pypdf>=4.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+pandas>=2.2.0
+
+# Graph Database
+neo4j>=5.17.0
+
+# NLP and Embeddings
+spacy>=3.7.0
+sentence-transformers>=2.3.0
+
+# Vector Database - PostgreSQL + pgvector
+psycopg2-binary>=2.9.9
+pgvector>=0.2.4
+sqlalchemy>=2.0.25
+asyncpg>=0.29.0
+
+# Utilities
+numpy>=1.26.0
+scikit-learn>=1.4.0
+aiofiles>=23.2.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+typing-extensions>=4.9.0

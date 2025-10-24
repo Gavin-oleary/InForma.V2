@@ -1,0 +1,7173 @@
+{
+  "generated_at": "2025-10-23T16:43:36.436185",
+  "total_unique_entities": 6617,
+  "by_type": {
+    "department": {
+      "total_unique": 115,
+      "total_mentions": 1696,
+      "top_entities": [
+        {
+          "text": "defensesystems",
+          "mentions": 1132,
+          "documents": 1132
+        },
+        {
+          "text": "qualityassurance",
+          "mentions": 252,
+          "documents": 252
+        },
+        {
+          "text": "humanresources",
+          "mentions": 130,
+          "documents": 130
+        },
+        {
+          "text": "ehs",
+          "mentions": 9,
+          "documents": 17
+        },
+        {
+          "text": "northrop grumman defense systems sector",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "mission assurance",
+          "mentions": 7,
+          "documents": 37
+        },
+        {
+          "text": "global supply chain",
+          "mentions": 6,
+          "documents": 17
+        },
+        {
+          "text": "quality and mission assurance",
+          "mentions": 5,
+          "documents": 7
+        },
+        {
+          "text": "supplier quality administration",
+          "mentions": 5,
+          "documents": 12
+        },
+        {
+          "text": "sqa",
+          "mentions": 5,
+          "documents": 11
+        },
+        {
+          "text": "engineering",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "operations",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "eh&s",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "business management",
+          "mentions": 3,
+          "documents": 6
+        },
+        {
+          "text": "manufacturing engineering",
+          "mentions": 3,
+          "documents": 18
+        },
+        {
+          "text": "quality operations",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "data management center",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "configuration management",
+          "mentions": 2,
+          "documents": 22
+        },
+        {
+          "text": "program management office",
+          "mentions": 2,
+          "documents": 9
+        },
+        {
+          "text": "medical department",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "facilities",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "tooling",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "shipping department",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "q&ma",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "supplier mission assurance",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "gsc",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "business systems",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "environmental, health and safety",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "logistics",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "material control",
+          "mentions": 2,
+          "documents": 9
+        },
+        {
+          "text": "environmental health and safety",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "business development",
+          "mentions": 2,
+          "documents": 5
+        },
+        {
+          "text": "supply chain management",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "mechanical engineering",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "advancedweaponsbu",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "quality management",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "ds-sss",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "data management",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "operations management",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sector records management",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "pmo",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "weapon systems division",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "technology, engineering, and manufacturing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tem",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "metal fabrication",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "tank ammo",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "composite machining",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rocket motor",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "test engineering",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "scheduling department",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "document_type": {
+      "total_unique": 152,
+      "total_mentions": 1756,
+      "top_entities": [
+        {
+          "text": "form",
+          "mentions": 1385,
+          "documents": 1385
+        },
+        {
+          "text": "workinstruction",
+          "mentions": 92,
+          "documents": 92
+        },
+        {
+          "text": "procedure",
+          "mentions": 68,
+          "documents": 68
+        },
+        {
+          "text": "manual",
+          "mentions": 26,
+          "documents": 26
+        },
+        {
+          "text": "checklist",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "tag",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "spreadsheet",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "statement of work",
+          "mentions": 6,
+          "documents": 17
+        },
+        {
+          "text": "change notice",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "pdr",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "cdr",
+          "mentions": 3,
+          "documents": 6
+        },
+        {
+          "text": "work order",
+          "mentions": 2,
+          "documents": 5
+        },
+        {
+          "text": "laboratory report",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "rfi",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "iwo",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "waf",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "sow",
+          "mentions": 2,
+          "documents": 12
+        },
+        {
+          "text": "intercompany work",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "subcontract",
+          "mentions": 2,
+          "documents": 8
+        },
+        {
+          "text": "request for information",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "drawing check list",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cease operations tag",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mishap report",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "first article inspection reports",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fair",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "internal design review checklist",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "drawing/print review checklist",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "product development plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "research and development plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "change notification",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "interface control drawing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "v&v matrix",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "product development specifications",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "test reports",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "test plans",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "test procedures",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "technical white paper",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "failure data analysis record",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "failure description record",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fault tree item resolution record",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "routing sequence procedure",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering analysis request",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "production drawings",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "control drawings",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "inspection record",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "purchase orders (pos)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "policy",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "interim change request",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "icr",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tfs",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "company": {
+      "total_unique": 14,
+      "total_mentions": 61,
+      "top_entities": [
+        {
+          "text": "northrop grumman",
+          "mentions": 30,
+          "documents": 50
+        },
+        {
+          "text": "northrop grumman systems corporation",
+          "mentions": 11,
+          "documents": 21
+        },
+        {
+          "text": "alliant techsystems operations llc",
+          "mentions": 7,
+          "documents": 20
+        },
+        {
+          "text": "northrop grumman fort worth",
+          "mentions": 2,
+          "documents": 5
+        },
+        {
+          "text": "northrop grumman defense systems",
+          "mentions": 2,
+          "documents": 18
+        },
+        {
+          "text": "northrop grumman special mission aircraft",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "general electrodynamics corporation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "southwest dispatch",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "atk",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "boeing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "northrop grumman – defense systems",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hr textron",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "orbital atk",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "iron mountain",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "location": {
+      "total_unique": 48,
+      "total_mentions": 147,
+      "top_entities": [
+        {
+          "text": "lake charles site",
+          "mentions": 55,
+          "documents": 64
+        },
+        {
+          "text": "warner robins",
+          "mentions": 13,
+          "documents": 22
+        },
+        {
+          "text": "middle river",
+          "mentions": 12,
+          "documents": 12
+        },
+        {
+          "text": "huntsville",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "lake charles",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "rocket center, wv",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "warner robins operating unit",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "fort worth",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "fort worth, tx",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "ft worth sites",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "ft. worth sites",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "gate a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 1020",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 3011",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lot k",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "4400 sen. j. bennett johnston avenue",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tool crib",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "hangar a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hangar c",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lake charles, la",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "maintenance and fabrication solutions",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "middle river site",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "abl – rocket center, wv",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fort worth tx",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lake charles, louisiana",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mclean, va",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hsv",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "abl - rocket center, wv",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "middle river sites",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ft. worth",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "martin state airport",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "msa",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "hangar 5",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "strawberry point",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fort worth texas",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 101a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 293",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 101",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "building 2071",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "robins afb",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "distribution center",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "stockroom",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wip",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "staging",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "packaging",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "warner robins, ga",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dshq - mclean, va",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rocket center, west virginia",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "process": {
+      "total_unique": 241,
+      "total_mentions": 260,
+      "top_entities": [
+        {
+          "text": "business acquisition process",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "configuration management",
+          "mentions": 3,
+          "documents": 22
+        },
+        {
+          "text": "root cause analysis",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "internal design review",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "engineering review board",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "systems security engineering",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "fca",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "quality inspection",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "test procedure red lining",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "verification stamp control",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "ndt",
+          "mentions": 2,
+          "documents": 13
+        },
+        {
+          "text": "calibration",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "design review",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "final design review",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "principles and operating practices (prop)",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "training effectiveness",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "new hire orientation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "remedial action",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mission assurance",
+          "mentions": 1,
+          "documents": 37
+        },
+        {
+          "text": "first article inspection",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "fai",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "aircraft flight release",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "decision gate reviews",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "missile competition",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "m&a/d project review process",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "position-to-win",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "competitive assessment",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "price-to-win",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "design-to-cost",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "assertion of restrictions",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "verification and validation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "senior review board",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "engineering management",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "risk and opportunity management",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "integration & test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "verification",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "validation",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "international cooperative programs",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "return to green plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "configuration change board",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering change process",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "configuration management system",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "data planning",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "data acquisition",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "acquisition",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "receiving and identification",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "stop work",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "terminations for convenience",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "make/buy",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "contract review",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "technical_term": {
+      "total_unique": 1543,
+      "total_mentions": 1867,
+      "top_entities": [
+        {
+          "text": "ndt",
+          "mentions": 11,
+          "documents": 13
+        },
+        {
+          "text": "pqdr",
+          "mentions": 6,
+          "documents": 7
+        },
+        {
+          "text": "statement of work",
+          "mentions": 6,
+          "documents": 17
+        },
+        {
+          "text": "configuration management",
+          "mentions": 6,
+          "documents": 22
+        },
+        {
+          "text": "esd",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "fod",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "independent research and development",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "wbs",
+          "mentions": 5,
+          "documents": 8
+        },
+        {
+          "text": "job hazard analysis",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "sow",
+          "mentions": 5,
+          "documents": 12
+        },
+        {
+          "text": "statistical process control",
+          "mentions": 5,
+          "documents": 10
+        },
+        {
+          "text": "cpqp",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "government furnished property",
+          "mentions": 5,
+          "documents": 7
+        },
+        {
+          "text": "nsn",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "electrostatic discharge",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "first article inspection",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "iwo",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "tdp",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "special test equipment",
+          "mentions": 4,
+          "documents": 10
+        },
+        {
+          "text": "iprs program",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "personal protective equipment",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "foreign object elimination",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "foreign object damage",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "calibration",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "rfp",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "foreign object debris",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "receiving inspection",
+          "mentions": 4,
+          "documents": 9
+        },
+        {
+          "text": "im&te",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "manufacturing execution system",
+          "mentions": 4,
+          "documents": 26
+        },
+        {
+          "text": "contract line item number",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "request for proposal",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "integrated product team",
+          "mentions": 4,
+          "documents": 14
+        },
+        {
+          "text": "clin",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "critical design review",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "engineering change order",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "maintenance manual",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "fai",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "technical data",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "risk work authorization",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "intercompany work order",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "asset number",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "ebom",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "ncta",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "key characteristics",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "risk assessment",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "job safety analysis",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "powered industrial truck",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "jha",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "gfp",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "sds",
+          "mentions": 3,
+          "documents": 5
+        }
+      ]
+    },
+    "system": {
+      "total_unique": 915,
+      "total_mentions": 1351,
+      "top_entities": [
+        {
+          "text": "quality management system",
+          "mentions": 54,
+          "documents": 54
+        },
+        {
+          "text": "mes",
+          "mentions": 25,
+          "documents": 25
+        },
+        {
+          "text": "sap",
+          "mentions": 22,
+          "documents": 23
+        },
+        {
+          "text": "manufacturing execution system",
+          "mentions": 22,
+          "documents": 26
+        },
+        {
+          "text": "solumina",
+          "mentions": 19,
+          "documents": 19
+        },
+        {
+          "text": "costpoint",
+          "mentions": 12,
+          "documents": 12
+        },
+        {
+          "text": "qms",
+          "mentions": 11,
+          "documents": 11
+        },
+        {
+          "text": "sharepoint",
+          "mentions": 11,
+          "documents": 12
+        },
+        {
+          "text": "principles and operating practices",
+          "mentions": 8,
+          "documents": 11
+        },
+        {
+          "text": "northrop grumman",
+          "mentions": 8,
+          "documents": 50
+        },
+        {
+          "text": "airborne systems integration center",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "erp1",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "gold",
+          "mentions": 8,
+          "documents": 9
+        },
+        {
+          "text": "command media",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "global supply chain",
+          "mentions": 7,
+          "documents": 17
+        },
+        {
+          "text": "quality system",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "eems",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "special mission aircraft",
+          "mentions": 6,
+          "documents": 9
+        },
+        {
+          "text": "configuration management",
+          "mentions": 6,
+          "documents": 22
+        },
+        {
+          "text": "integrated product team",
+          "mentions": 6,
+          "documents": 14
+        },
+        {
+          "text": "abl operations",
+          "mentions": 6,
+          "documents": 9
+        },
+        {
+          "text": "gagetrak",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "wawf",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "cats",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "asic",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "erp system",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "ngds",
+          "mentions": 5,
+          "documents": 20
+        },
+        {
+          "text": "1erp",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "enterprise resource planning",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "cm",
+          "mentions": 5,
+          "documents": 8
+        },
+        {
+          "text": "evms",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "logistics and fabrication solutions",
+          "mentions": 4,
+          "documents": 7
+        },
+        {
+          "text": "crtm",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "2is solutions",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "iprs",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "program execution framework",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "northrop grumman openline",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "cribmaster",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "dcma",
+          "mentions": 4,
+          "documents": 18
+        },
+        {
+          "text": "sams",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "learning exchange",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "cpats",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "northrop grumman defense systems",
+          "mentions": 3,
+          "documents": 18
+        },
+        {
+          "text": "ims",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "computer aided design",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "cad",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "intranet program review system",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "contract requirements traceability matrix",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "quality management systems",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "dod hotline",
+          "mentions": 3,
+          "documents": 3
+        }
+      ]
+    },
+    "role": {
+      "total_unique": 999,
+      "total_mentions": 1737,
+      "top_entities": [
+        {
+          "text": "program manager",
+          "mentions": 71,
+          "documents": 71
+        },
+        {
+          "text": "mission assurance",
+          "mentions": 27,
+          "documents": 37
+        },
+        {
+          "text": "mission assurance manager",
+          "mentions": 21,
+          "documents": 21
+        },
+        {
+          "text": "government flight representative",
+          "mentions": 17,
+          "documents": 17
+        },
+        {
+          "text": "manufacturing engineering",
+          "mentions": 15,
+          "documents": 18
+        },
+        {
+          "text": "program management",
+          "mentions": 14,
+          "documents": 17
+        },
+        {
+          "text": "manufacturing engineer",
+          "mentions": 14,
+          "documents": 14
+        },
+        {
+          "text": "auditor",
+          "mentions": 14,
+          "documents": 14
+        },
+        {
+          "text": "operations manager",
+          "mentions": 14,
+          "documents": 14
+        },
+        {
+          "text": "engineering manager",
+          "mentions": 13,
+          "documents": 13
+        },
+        {
+          "text": "mission assurance engineer",
+          "mentions": 11,
+          "documents": 11
+        },
+        {
+          "text": "contract manager",
+          "mentions": 11,
+          "documents": 11
+        },
+        {
+          "text": "quality engineering",
+          "mentions": 11,
+          "documents": 12
+        },
+        {
+          "text": "matt joseph",
+          "mentions": 10,
+          "documents": 10
+        },
+        {
+          "text": "production control",
+          "mentions": 10,
+          "documents": 12
+        },
+        {
+          "text": "gfr",
+          "mentions": 10,
+          "documents": 11
+        },
+        {
+          "text": "property administrator",
+          "mentions": 10,
+          "documents": 10
+        },
+        {
+          "text": "buyer",
+          "mentions": 10,
+          "documents": 10
+        },
+        {
+          "text": "program review authority",
+          "mentions": 9,
+          "documents": 10
+        },
+        {
+          "text": "manager, engineering",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "manager, logistics",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "contracting officer",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "material planner",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "inspector",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "material program manager",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "mission assurance engineering",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "project engineer",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "program management office",
+          "mentions": 7,
+          "documents": 9
+        },
+        {
+          "text": "subcontract administrator",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "seller",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "subcontractor",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "material control",
+          "mentions": 7,
+          "documents": 9
+        },
+        {
+          "text": "dcma",
+          "mentions": 6,
+          "documents": 18
+        },
+        {
+          "text": "supervisor",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "contracts administrator",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "contract administrator",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "quality engineer",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "product engineer",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "site leadership",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "ehs",
+          "mentions": 6,
+          "documents": 17
+        },
+        {
+          "text": "abl responsible level 3",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "abl personnel",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "sme",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "chief inspector",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "financial analyst",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "contracts manager",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "pra",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "process engineer",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "responsible engineer",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "supply chain",
+          "mentions": 5,
+          "documents": 6
+        }
+      ]
+    },
+    "document_reference": {
+      "total_unique": 304,
+      "total_mentions": 571,
+      "top_entities": [
+        {
+          "text": "wr-a-0101",
+          "mentions": 18,
+          "documents": 18
+        },
+        {
+          "text": "lc-m-0111m",
+          "mentions": 14,
+          "documents": 15
+        },
+        {
+          "text": "lc-q-1336m",
+          "mentions": 14,
+          "documents": 15
+        },
+        {
+          "text": "lc-a-0409",
+          "mentions": 13,
+          "documents": 13
+        },
+        {
+          "text": "wr-m-4100",
+          "mentions": 12,
+          "documents": 12
+        },
+        {
+          "text": "lc-m-0110m",
+          "mentions": 9,
+          "documents": 9
+        },
+        {
+          "text": "lc-m-0303",
+          "mentions": 9,
+          "documents": 9
+        },
+        {
+          "text": "asic-e-2033",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "lc-q-0505",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "lc-q-2217",
+          "mentions": 6,
+          "documents": 7
+        },
+        {
+          "text": "lc-q-0906",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "wr-e-0010",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "wr-m-0010",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "wr-a-0051",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "asic-v-4001",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "asic-e-2003",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "lc-q-1047",
+          "mentions": 5,
+          "documents": 10
+        },
+        {
+          "text": "lc-q-1043",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "wr-d-0100",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "wr-e-0404",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "wr-e-0405",
+          "mentions": 5,
+          "documents": 6
+        },
+        {
+          "text": "asic-v-5805",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "asic-v-0510",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "asic-e-2001",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "lc-x-001m",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "lc-q-1046",
+          "mentions": 4,
+          "documents": 6
+        },
+        {
+          "text": "lc-m-0503",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "lc-v-0502",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "sma-v-4002",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "llc-q-2217",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "wr-r-0001",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "asic-d-101",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "sma-q-0100m",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "asic-e-2016",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "asic-e-2020",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "asic-e-2004",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "asic-q-0517",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "lc-i-1603",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-v-0602",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-q-1103",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "lc-k-0608",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-m-0620",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-n-0403",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-q-1412",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "lc-q-1020",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "lc-v-0406",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "sma-q-0517",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "wr-e-2219",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "wr-e-0018",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "wr-e-0017",
+          "mentions": 3,
+          "documents": 3
+        }
+      ]
+    },
+    "organization": {
+      "total_unique": 90,
+      "total_mentions": 193,
+      "top_entities": [
+        {
+          "text": "ngds",
+          "mentions": 14,
+          "documents": 20
+        },
+        {
+          "text": "alliant techsystems operations llc",
+          "mentions": 13,
+          "documents": 20
+        },
+        {
+          "text": "northrop grumman",
+          "mentions": 12,
+          "documents": 50
+        },
+        {
+          "text": "northrop grumman defense systems",
+          "mentions": 12,
+          "documents": 18
+        },
+        {
+          "text": "northrop grumman systems corporation",
+          "mentions": 9,
+          "documents": 21
+        },
+        {
+          "text": "defense contract management agency",
+          "mentions": 8,
+          "documents": 12
+        },
+        {
+          "text": "dcma",
+          "mentions": 8,
+          "documents": 18
+        },
+        {
+          "text": "northrop grumman corporation",
+          "mentions": 7,
+          "documents": 8
+        },
+        {
+          "text": "supplier quality administration",
+          "mentions": 5,
+          "documents": 12
+        },
+        {
+          "text": "sqa",
+          "mentions": 5,
+          "documents": 11
+        },
+        {
+          "text": "international organization for standardization",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "northrop grumman defense sector",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "louisiana department of environmental quality",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "northrop grumman fort worth",
+          "mentions": 3,
+          "documents": 5
+        },
+        {
+          "text": "national institute of standards and technology",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "special mission aircraft",
+          "mentions": 2,
+          "documents": 9
+        },
+        {
+          "text": "united states government",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "abl",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "lockheed martin",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "atk",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "national weather service",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "society of automotive engineers",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "directorate of defense trade controls",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "allegany ballistics laboratory",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "dod",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "flight standards district office",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sma",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "ftc order compliance team",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ngds sector",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "federal trade commission",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "national defense industrial association",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "international council on systems engineering",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "northrop grumman aeronautics systems sector",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ngas",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "defense contract audit agency",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dcaa",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "navsea",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ieee",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "defense contractor management agency",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "federal aviation administration",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "nws",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "national oceanic atmospheric administration",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "noaa",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ppg",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cts",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "u.s. department of transportation",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "dot",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "calcasieu parish emergency planning committee",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lake charles memorial hospital",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "chennault international airport authority",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "standard": {
+      "total_unique": 708,
+      "total_mentions": 1035,
+      "top_entities": [
+        {
+          "text": "as9100",
+          "mentions": 36,
+          "documents": 36
+        },
+        {
+          "text": "iso 9001:2015",
+          "mentions": 34,
+          "documents": 34
+        },
+        {
+          "text": "iso 9001",
+          "mentions": 22,
+          "documents": 22
+        },
+        {
+          "text": "as9110",
+          "mentions": 15,
+          "documents": 15
+        },
+        {
+          "text": "as9120",
+          "mentions": 14,
+          "documents": 14
+        },
+        {
+          "text": "far 52.245-1",
+          "mentions": 13,
+          "documents": 14
+        },
+        {
+          "text": "osha",
+          "mentions": 9,
+          "documents": 10
+        },
+        {
+          "text": "dcma inst 8210.1",
+          "mentions": 9,
+          "documents": 9
+        },
+        {
+          "text": "federal acquisition regulation",
+          "mentions": 8,
+          "documents": 8
+        },
+        {
+          "text": "nispom",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "dod 4145.26-m",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "itar",
+          "mentions": 6,
+          "documents": 6
+        },
+        {
+          "text": "co q100",
+          "mentions": 6,
+          "documents": 8
+        },
+        {
+          "text": "federal aviation administration",
+          "mentions": 5,
+          "documents": 7
+        },
+        {
+          "text": "faa",
+          "mentions": 5,
+          "documents": 7
+        },
+        {
+          "text": "far",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "iso",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "federal acquisition regulations",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "iso 14001",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "dfars 252.242-7004",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "iso 9001:200x",
+          "mentions": 5,
+          "documents": 5
+        },
+        {
+          "text": "ctm j100",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "national industrial security program operating manual",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "ipc 9191",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "ansi/asqc b1",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "ansi/asqc b2",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "ansi/asqc b3",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "dcma inst 8210.1b",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "nas410",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "lc-q-1047",
+          "mentions": 4,
+          "documents": 10
+        },
+        {
+          "text": "far 52.209-6",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "t9001",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "ear",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "asic-e-2000",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "as9102",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "co a302",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "v200-01-dsm",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "as9100d",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "eac",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "astm",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "iso9001:2015",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "cost accounting standards",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "hops",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "ipc-pc-90",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "northrop grumman standards of business conduct",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "defense federal acquisition regulation supplement",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "dfars",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "rcra",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "mil-std-130",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "ams 2770",
+          "mentions": 3,
+          "documents": 3
+        }
+      ]
+    },
+    "component": {
+      "total_unique": 332,
+      "total_mentions": 348,
+      "top_entities": [
+        {
+          "text": "aircraft",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "special test equipment",
+          "mentions": 3,
+          "documents": 10
+        },
+        {
+          "text": "ground support equipment",
+          "mentions": 3,
+          "documents": 7
+        },
+        {
+          "text": "aircraft serial number",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "forward pricing rates",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "personal protective equipment",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "overhead crane",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "printed wiring board",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "aircraft tail",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "altimeter",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "work card",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "electronic part",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "cca",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "03-a-f0101",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a-600-001-ablf",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "qa-004",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "diesel engine fire pump controller",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "step file",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "solid models",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "security cameras",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "grounding points",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cage code",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "part or identifying number",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "patch panels",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "m22759/16-20-9",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fire bottle squibs",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gmlrs he container",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mori seiki sl-603",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rocket motor",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "warhead case",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ignition system",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "nozzle assembly",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "solid rocket motors (srms)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "s-sota fpga security controller",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gots secure processor",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "shop drawings",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "process drawings",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "technology notes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "technotes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "trip reports",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "interoffice memorandum",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "statistical process control",
+          "mentions": 1,
+          "documents": 10
+        },
+        {
+          "text": "out of family notifications",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "unit operating procedure",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "temporary operating procedure",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "inter-contract material transfer",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "federal condition codes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "background processor",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "labor reconcile genie",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hyperfind queries",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "requirement": {
+      "total_unique": 73,
+      "total_mentions": 76,
+      "top_entities": [
+        {
+          "text": "pace review",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "dfars 252.211-7007",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "certified cost or pricing data",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "ground flight risk clause",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "industrial funding fee",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "contract access fees",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "anti-corruption due diligence",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "3 ounces zinc primer per hour limit",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "personal protective equipment",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "cdrl",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "clin",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "shelf life extension",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special airworthiness certificate",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "drug and alcohol free workplace and testing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "30 psig",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "10 seconds travel time",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "weekly inspections",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "respirator certification",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "emergency routes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hepatitis b vaccination",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "universal precautions",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "first aid, cpr, aed",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lock out and tag out procedures",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "emergency lock removal",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "55.122",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "55.124",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "permissible exposure limit",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "pel",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "sof",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "gmi",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "reasonable country of origin inquiry",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rcoi",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "delegation of procurement authority",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dopa",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cpsr readiness",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "procurement analysis and compliance evaluation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mob process",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "make-or-buy program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "supplier banking information authentication",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "goods receipts",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "request for waiver deviation approval",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mentor protégé agreement",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "mpa",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "u.s. government security clearance",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "general requirements for the competence of testing and calibration laboratories",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dfars 252.246.7007",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dfars 252.246.7008",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "federal aviation agency",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "opspecs",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "airworthiness directives",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "procedure": {
+      "total_unique": 124,
+      "total_mentions": 145,
+      "top_entities": [
+        {
+          "text": "q1-dso",
+          "mentions": 5,
+          "documents": 7
+        },
+        {
+          "text": "e103-dso",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "p-910",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "wi-825-010-pm",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "a302-dso",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "ecr",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "request for deviation/waiver",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "rfd/w",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "prop d101-dso",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "d120-dso",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "hot work permit",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "wi-823-010-pm",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "wi-824-010-pm",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "p-854",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "p-912",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "p-600 planning",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "p-851 control of production and service provision",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a301-dso",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "co a302a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a305-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a306-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a525-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a602-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a755-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a887-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a888-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a997-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "aac-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering advance material request",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "eamr",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "eco",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "engineering change order",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "engineering change request",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "configuration reference table",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "crt",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering change proposal",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ecp",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dmr/irf",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "system engineering management planning",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "system engineering",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "se",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "drawing number assignment",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "drawing tree",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "design requirements procedure",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e104-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e101-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e106-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e104-dsm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "k200-dsm",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "ctm aw100",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "document": {
+      "total_unique": 276,
+      "total_mentions": 307,
+      "top_entities": [
+        {
+          "text": "subcontract",
+          "mentions": 6,
+          "documents": 8
+        },
+        {
+          "text": "statement of work",
+          "mentions": 4,
+          "documents": 17
+        },
+        {
+          "text": "purchase order",
+          "mentions": 4,
+          "documents": 8
+        },
+        {
+          "text": "sow",
+          "mentions": 3,
+          "documents": 12
+        },
+        {
+          "text": "certificate of conformance",
+          "mentions": 3,
+          "documents": 8
+        },
+        {
+          "text": "work authorization form",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "dd form 1149",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "request for proposal",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "semp",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "software development plan",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "software test plan",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "at&t technology statistical quality control handbook",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "tailoring memorandum",
+          "mentions": 2,
+          "documents": 5
+        },
+        {
+          "text": "program management plan",
+          "mentions": 2,
+          "documents": 5
+        },
+        {
+          "text": "safety data sheet",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "lc-e-0701",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "task order",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "technical data package",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "ndt certification record",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "approved supplier list",
+          "mentions": 2,
+          "documents": 4
+        },
+        {
+          "text": "nonconformance report",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "ds records retention schedule",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "retention schedule",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "contract",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "waf",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "dd form 1348",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "dd form 250",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "annual operating plan",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "c101-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "request for information",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "p100-05-dsf",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "p100-dso",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "c-001-002-ablf",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "bill of material",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "basis of estimates",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "certificate of current cost or pricing data",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cas certificate",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cas disclosure statement",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "program analysis plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "out of family notification (oofn)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dop/gop",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "proofing plans",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ratwi",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "safety data sheets (sdss)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "master controlled material list (cml)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "design engineering plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "software configuration management plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "configuration management plan",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "systems engineering management plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "software development planning checklist",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "document_id": {
+      "total_unique": 150,
+      "total_mentions": 156,
+      "top_entities": [
+        {
+          "text": "lc-n-f002",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "lc-q-1046",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "wr-v-wi0213",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "wr-v-wi0210",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "x201-01-dsf",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "gtm-kb-001",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "asic-e-2002",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "mr054255dd",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-e-2004",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "asic-e-2008",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "asic-e-2008a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-e-2016",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "asic-e-2020",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "asic-e-2031",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "asic-q-0507",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-q-0507a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-q-0507b",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q1-6-01-dsw",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "asic-q-0509",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-q-0509a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-q-0517",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "asic-q-0517c",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "asic-q-0521",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0100",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-h-0120",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0205",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0401",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0403",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "lc-k-0500",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0508",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0509",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0511-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0511",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-k-0511-f002",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0512",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0514",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-k-0608-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0608-f002",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-0901",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-k-1001.01",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-1002.01",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f004",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f031",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f041",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f060",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f101",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f106",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-k-f110",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-0105",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-0106",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "form": {
+      "total_unique": 58,
+      "total_mentions": 70,
+      "top_entities": [
+        {
+          "text": "dd form 1149",
+          "mentions": 3,
+          "documents": 6
+        },
+        {
+          "text": "f-823-021-pm",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "pscd-36",
+          "mentions": 3,
+          "documents": 3
+        },
+        {
+          "text": "work authorization form",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "lc-q-0906.07-f002",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "pscd-30",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "f-824-011-pm",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "f-824-012-pm",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "f-825-011-pm",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "form 2008-a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "c-206-001-ablf",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dd2345",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "c-620 journal voucher upload",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "c-901",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "waf",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "lc-c-f054a",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "parts return authorization form",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dd1149",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "afmes form 18",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-f011",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "lc-m-f131",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-0201-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dd form 250",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-q-f077",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "q4-f044",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q4-f045",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q4-f049",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1020-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "quality control traveler",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1018.60-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-f037",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "q4-f037",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "customer inspection call sheet",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "departmental call sheet",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1401-f001",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-q-1413-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "c-p001",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "dd form 1348-1a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sma-v-5802-a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-920-007-op",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-720-004-hr",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-740-002-pm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-823-011-pm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-824-022-pm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fd-830-001-en",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "f-822-031-pm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-e-f0404",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-f2131",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-m-f0021",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-m-f0027-a",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "contract_type": {
+      "total_unique": 12,
+      "total_mentions": 12,
+      "top_entities": [
+        {
+          "text": "indefinite delivery, indefinite quantity",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cpff",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "time-and-materials type subcontract",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cost-reimbursement",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fixed-price with progress payments",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ffp",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "cp/cr",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "direct commercial sale",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "direct commercial contract",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "firm fixed price",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "cost plus",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cost reimbursable",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "review_type": {
+      "total_unique": 7,
+      "total_mentions": 7,
+      "top_entities": [
+        {
+          "text": "internal design review",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "preliminary design review",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "system requirements review",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "internal concept review",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "critical design review",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "functional configuration audit",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "physical configuration audit",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "discipline": {
+      "total_unique": 7,
+      "total_mentions": 7,
+      "top_entities": [
+        {
+          "text": "structural analysis",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ballistics analysis",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "chemistry/propellants",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "electrical engineering",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "composites",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "energetics",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "non-destructive testing",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "test_type": {
+      "total_unique": 11,
+      "total_mentions": 11,
+      "top_entities": [
+        {
+          "text": "lot acceptance test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "static test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hydro burst test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "environmental test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "control test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "experimental test",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "heat treat coupons",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "salt spray panel testing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "coolanol analysis",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "failure analysis tests",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "shelf-life extension",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "review_board": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "engineering review board",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "senior review board",
+          "mentions": 1,
+          "documents": 6
+        }
+      ]
+    },
+    "group": {
+      "total_unique": 7,
+      "total_mentions": 8,
+      "top_entities": [
+        {
+          "text": "proofing council",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "thermal and structural analysis group",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ballistics group",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "energetic technologies and laboratories",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "senior review board",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "receiving inspection",
+          "mentions": 1,
+          "documents": 9
+        },
+        {
+          "text": "facilities working group",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "team": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "integrated product team (ipt)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "standard estimating team",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ipt",
+          "mentions": 1,
+          "documents": 8
+        },
+        {
+          "text": "integrated product team",
+          "mentions": 1,
+          "documents": 14
+        }
+      ]
+    },
+    "test": {
+      "total_unique": 7,
+      "total_mentions": 7,
+      "top_entities": [
+        {
+          "text": "lot acceptance test (lat)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering evaluation test (eet)",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "shelf life extension (sle) testing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "atp",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "final acceptance tests",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ground test plans",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "flight test plans",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "material": {
+      "total_unique": 17,
+      "total_mentions": 17,
+      "top_entities": [
+        {
+          "text": "minimum signature propellant",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "pbxn-110 explosive",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lead citrate",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "friable asbestos material",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "non friable asbestos material",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "3m preservation sealing tape 481",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "isopropyl alcohol",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cab-o-sil m5",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cadmium",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "300 series stainless steel",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "15-5ph stainless steel",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "17-4ph stainless steel",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "17-7ph stainless steel",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "white matte litho",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "permanent adhesive",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "pink foam dunnage",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "heat sink compound",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "methodology": {
+      "total_unique": 13,
+      "total_mentions": 15,
+      "top_entities": [
+        {
+          "text": "agile",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "plan-do-check-act",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "scrum",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "waterfall",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "spiral",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "incremental",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "evolutionary",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lean enterprise",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "risk-based-thinking",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "pdca",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "8-d",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "5 why's",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ishikawa diagram",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "model": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "systems-v model",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "review": {
+      "total_unique": 10,
+      "total_mentions": 11,
+      "top_entities": [
+        {
+          "text": "preliminary design review",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "pink team",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "red team",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gold team",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "system requirements review",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "critical design review",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "test readiness reviews",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "internal design review",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "technical review board",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "safety review board",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "milestone": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "preliminary design review",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "pdr",
+          "mentions": 1,
+          "documents": 5
+        }
+      ]
+    },
+    "agency": {
+      "total_unique": 9,
+      "total_mentions": 9,
+      "top_entities": [
+        {
+          "text": "fcc",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ntia",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "nasa",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "faa",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "epa",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "federal aviation administration",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "defense contract management agency",
+          "mentions": 1,
+          "documents": 12
+        },
+        {
+          "text": "defense logistics information service",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "department of defense",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "committee": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "inter-department radio advisory committee",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "irac",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "arms transfer technology release senior steering group",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "attr ssg",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "spectrum": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "ism bands",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "policy": {
+      "total_unique": 7,
+      "total_mentions": 7,
+      "top_entities": [
+        {
+          "text": "co aw100",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "return to work policy",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "corporate policy cp k1",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ushr 2-21",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "employee conduct and discipline",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ushr 4-21",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e100-01-dsh",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "chart_type": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "xm-bar chart",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rm chart",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "variable charts",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "product": {
+      "total_unique": 5,
+      "total_mentions": 5,
+      "top_entities": [
+        {
+          "text": "hellfire rocket motor",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "r9b/r9e warhead",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tactical propulsion systems",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "laser initiation systems",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "explosive warheads",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "contract_term": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "clin",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "fob",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "do rating",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "identifier": {
+      "total_unique": 16,
+      "total_mentions": 23,
+      "top_entities": [
+        {
+          "text": "y2xr337b",
+          "mentions": 7,
+          "documents": 7
+        },
+        {
+          "text": "myid",
+          "mentions": 2,
+          "documents": 7
+        },
+        {
+          "text": "employee id",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "job control number",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "jcn",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "redline flag note",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tail#",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "traveler number",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "qct-lcs9930001-1",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "duns",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cage",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "v145k",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "uva222",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rid",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "car number",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fair identifier",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "classification": {
+      "total_unique": 13,
+      "total_mentions": 13,
+      "top_entities": [
+        {
+          "text": "sensitive compartmented information",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sci",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special access program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sap",
+          "mentions": 1,
+          "documents": 23
+        },
+        {
+          "text": "proprietary level 1",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "1.4s",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "u.s. persons",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fully regulated generator",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "conditionally exempt small quantity generator",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "northrop grumman private/proprietary level 1",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "labor surplus area",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "a-accept",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "d-discrepant",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "contract": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "n00024-02-l-4064",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "n00024-93-e-8101",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "facility": {
+      "total_unique": 26,
+      "total_mentions": 35,
+      "top_entities": [
+        {
+          "text": "lake charles site",
+          "mentions": 8,
+          "documents": 64
+        },
+        {
+          "text": "abl operations",
+          "mentions": 3,
+          "documents": 9
+        },
+        {
+          "text": "rocket center, wv",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "b415",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "allegany ballistics laboratory",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "abl",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "security control centers",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fabrication center bldg 3001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "bldg 4320",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tool crib",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "maintenance and fabrication solutions",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lake charles manufacturing and modification center",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "3d inspection facility",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fabrication center",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "ndi laboratory",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "elkton facility",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hazardous waste storage area",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hwsa",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "treatment, storage, or disposal facility",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tsdf",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "logistics and fabrication solutions",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "systems integration lab",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "treatment storage disposal facility",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "warner robins operating unit",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "warner robins distribution center",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "101 industrial park blvd",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "program": {
+      "total_unique": 22,
+      "total_mentions": 22,
+      "top_entities": [
+        {
+          "text": "abl respiratory protection program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cadmium protection program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hexavalent chromium protection program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e-6",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "p-3",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "kc-10",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e-6b",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "fab center programs",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tssr program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "p-3 program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "e-6b immc",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "te-6b ift",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mk 74 program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "nonconformity and corrective action programs",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "engineering and manufacturing development",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "b-1 manufacturing",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "tool control program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "aaq-24",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "apn-241",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "esd control program",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "aaq-24 program",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mentor protégé",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "substance": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "hexavalent chromium",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "jet fuel",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "liquid oxygen",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "service": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "related services",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "agreement": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "collaborative agreements",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "address": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "4400 senator j. bennett johnston avenue",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "4400 sen. j. bennett johnston avenue, lake charles, la. 70615",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "4400 j. bennett johnston avenue lake charles, la 70615",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "4400 sen. j. b. johnston ave",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "aircraft": {
+      "total_unique": 8,
+      "total_mentions": 15,
+      "top_entities": [
+        {
+          "text": "e-6b",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "te-6b",
+          "mentions": 4,
+          "documents": 4
+        },
+        {
+          "text": "p-3",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "e-6b immc",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "jstars",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "b-52",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gfrc aircraft",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special mission aircraft",
+          "mentions": 1,
+          "documents": 9
+        }
+      ]
+    },
+    "manual": {
+      "total_unique": 6,
+      "total_mentions": 7,
+      "top_entities": [
+        {
+          "text": "united states human resources manual",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "ctm 200",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ctm n202",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "facilities company manual",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q-003-ablm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q-008-ablm",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "form_id": {
+      "total_unique": 11,
+      "total_mentions": 13,
+      "top_entities": [
+        {
+          "text": "lc-m-f011",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "lc-h-0100-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0403-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0403-f002",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0403-f003",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0403-f006",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-h-0404-f001",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "lc-k-f121",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-f024",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-0303-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-f020",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "board": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "skills training and certification board",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "skills training certification board",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "ldd board",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "media": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "kplc, channel 7",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "kykz fm 96.1",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "reference": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "k102-tso",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "regulation": {
+      "total_unique": 5,
+      "total_mentions": 10,
+      "top_entities": [
+        {
+          "text": "defense priorities and allocation system regulation",
+          "mentions": 4,
+          "documents": 5
+        },
+        {
+          "text": "15 cfr part 700",
+          "mentions": 3,
+          "documents": 4
+        },
+        {
+          "text": "rcra",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "dpas",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "defense priorities and allocations system",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "document_title": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "first report of incident",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "accidental/unintentional refrigerant venting report",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "notification of safety alert",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "safety and health - monthly inspection",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "schedule": {
+      "total_unique": 5,
+      "total_mentions": 5,
+      "top_entities": [
+        {
+          "text": "lake charles site master phasing schedule",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "shop operating plan",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sop",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "annual operating plan",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "aop",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "equipment": {
+      "total_unique": 46,
+      "total_mentions": 46,
+      "top_entities": [
+        {
+          "text": "boroscope",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "x-ray",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "drill chuck",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "vertical mill",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "150lb fire extinguisher",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gray-top vacutainers",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "purple-top vacutainers",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cold storage",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "frequency converters",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "200 amp junction boxes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "partlow model # 2702s10030301",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "freezers",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "field / dc",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "field / ac",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "uv-a lamps",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "black lights",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "light meter",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "tmde",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "measuring and test equipment",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "scanner",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "gage block set",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "pogo plate",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "life support equipment",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "inspection stamps",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "operations stamps",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "air-purifying respirator",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "apr",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "contaminated sharps",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rmt-4000 compressed air foam",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ground support equipment",
+          "mentions": 1,
+          "documents": 7
+        },
+        {
+          "text": "gse",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "test equity model 115",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "vacuum oven",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "boekel scientific dry cabinet",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "esd wrist-ground strap",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "m100l fg-tt-a laser wire marker",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "artos cs-338 wire processor",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sc-338 wire processor",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "traveling wave tube test system",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "chill plate",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "material handling equipment",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special test equipment",
+          "mentions": 1,
+          "documents": 10
+        },
+        {
+          "text": "hakko fx301b",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "penetrameter",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ppe",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "shadow boards",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "safety_category": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "unsafe act",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "unsafe condition",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "designation": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "o&a",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "ur",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "form_reference": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "lc-q-f077",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "component status/history record",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "ac23",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "device": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "energy-isolating device",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "field": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "chargeable business area",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "facilities request no",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "tag": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "component status/history record",
+          "mentions": 1,
+          "documents": 4
+        }
+      ]
+    },
+    "record_type": {
+      "total_unique": 1,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "aircraft records",
+          "mentions": 2,
+          "documents": 2
+        }
+      ]
+    },
+    "code_system": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "q-codes",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "corrective_action": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "ca q4091482",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ca q4126681",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q4092160",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "q4085504",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "stamp_type": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "jim",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "certification": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "level 3 certification",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "form_identifier": {
+      "total_unique": 15,
+      "total_mentions": 15,
+      "top_entities": [
+        {
+          "text": "lc-q-1103-f006",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-f094",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1103",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "lc-q-1313-f002",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1313",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1313-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1336m-f001",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1336m-f002",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1336m",
+          "mentions": 1,
+          "documents": 15
+        },
+        {
+          "text": "lc-q-f077",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "lc-q-1337",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-m-0110m-f008",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "dsf-457",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1338",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "lc-q-1401-f001",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "initiative": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "2019 process improvement initiative",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "storage": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "nmc storage container",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "status": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "serviceable",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "repairable",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "scrap",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "organizational_unit": {
+      "total_unique": 9,
+      "total_mentions": 9,
+      "top_entities": [
+        {
+          "text": "psm ou",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "principles and operating practices",
+          "mentions": 1,
+          "documents": 11
+        },
+        {
+          "text": "abl",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "abl rocket center",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "operating unit",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "ou",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "o3 operating unit",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special projects",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "sp",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "organizational_structure": {
+      "total_unique": 2,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "integrated product teams",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "ipts",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "priority_rating": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "dx",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "do",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "checklist": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "operations preflight checklist",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "operations thru-flt checklist",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "person": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "cory maxwell",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "howell, blake",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "nelson, riley o",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "veal, steve v",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "report": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "inv001t - expiring materials report",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "project": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "irad project",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "rwa",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "code": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "material charge code",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "1ltu5",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "work_instruction": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "wi-912-001-pm",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wi-930-001-ma",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "rating_system": {
+      "total_unique": 1,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "dpas rating",
+          "mentions": 4,
+          "documents": 5
+        }
+      ]
+    },
+    "clause": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "limitation of buyer's obligation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "limitation of government's obligation",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "changes clause",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "business_function": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "client-facing application",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "business_unit": {
+      "total_unique": 2,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "defense systems sector",
+          "mentions": 2,
+          "documents": 3
+        },
+        {
+          "text": "weapons integration & mission solutions operating unit",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "state": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "delaware corporation",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "acronym": {
+      "total_unique": 5,
+      "total_mentions": 5,
+      "top_entities": [
+        {
+          "text": "sqma",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "sow",
+          "mentions": 1,
+          "documents": 12
+        },
+        {
+          "text": "prop",
+          "mentions": 1,
+          "documents": 4
+        },
+        {
+          "text": "po",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "mob",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "business_category": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "critical suppliers",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "phase": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "pre-solicitation phase",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "entity": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "mob board",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "property_type": {
+      "total_unique": 6,
+      "total_mentions": 6,
+      "top_entities": [
+        {
+          "text": "northrop grumman intellectual property",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "government property",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "customer property",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "gfp",
+          "mentions": 1,
+          "documents": 5
+        },
+        {
+          "text": "government/customer furnished property",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "contractor acquired property",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "item_category": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "commercial items",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "regulation_reference": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "2.101",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "template": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "program engineering cost estimate template",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "document_section": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "ground rules and assumptions",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "cost estimate summary",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "agreement_type": {
+      "total_unique": 6,
+      "total_mentions": 6,
+      "top_entities": [
+        {
+          "text": "other transaction agreements",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ota",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "public private partnership",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "taa",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "mla",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "wda",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "metric": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "meac",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "cost_element": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "evaluated direct cost",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "handbook": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "ph-008-01-ablh",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "ph-520-01-ablh",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "concept": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "diminishing manufacturing sources and material shortages",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "dmsms",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "framework": {
+      "total_unique": 4,
+      "total_mentions": 5,
+      "top_entities": [
+        {
+          "text": "program execution framework",
+          "mentions": 2,
+          "documents": 6
+        },
+        {
+          "text": "pef",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "integrated product team",
+          "mentions": 1,
+          "documents": 14
+        },
+        {
+          "text": "ipt",
+          "mentions": 1,
+          "documents": 8
+        }
+      ]
+    },
+    "technical": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "electrical drawings",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "hazard": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "hbv",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "hiv",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hepatitis c",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "waste_type": {
+      "total_unique": 3,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "regulated waste",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "acute hazardous waste",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "hazardous waste",
+          "mentions": 1,
+          "documents": 3
+        }
+      ]
+    },
+    "medical": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "hepatitis b vaccine",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "hepatitis b virus",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "baseline": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "functional baseline",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "software": {
+      "total_unique": 2,
+      "total_mentions": 3,
+      "top_entities": [
+        {
+          "text": "solidworks",
+          "mentions": 2,
+          "documents": 2
+        },
+        {
+          "text": "autocad",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "format": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "dxf",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "audit": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "physical configuration audit",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "functional configuration audit",
+          "mentions": 1,
+          "documents": 4
+        }
+      ]
+    },
+    "event": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "flight test mission brief",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "flight test mission debrief",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "transaction_code": {
+      "total_unique": 6,
+      "total_mentions": 6,
+      "top_entities": [
+        {
+          "text": "mb1a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mi01",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mi21",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mi02",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mi04",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "mi20",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "cost_category": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "m&ie",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "site": {
+      "total_unique": 1,
+      "total_mentions": 9,
+      "top_entities": [
+        {
+          "text": "warner robins",
+          "mentions": 9,
+          "documents": 22
+        }
+      ]
+    },
+    "site_code": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "wrg",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "customer": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "us air force",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "navy",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "marine corps",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "foreign military",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "procedure_number": {
+      "total_unique": 6,
+      "total_mentions": 6,
+      "top_entities": [
+        {
+          "text": "wr-k-2321",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-3111",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-5041",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-8021",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-8381",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "wr-k-9000",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "form_number": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "wr-k-f1000-b",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-f1030-a",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-f1030-b",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "wr-k-f2081",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "area_classification": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "fod critical areas",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "fod control areas",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "technical_spec": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "32 awg",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "8 awg",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "equipment_type": {
+      "total_unique": 5,
+      "total_mentions": 5,
+      "top_entities": [
+        {
+          "text": "assigned toolboxes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "community toolboxes",
+          "mentions": 1,
+          "documents": 1
+        },
+        {
+          "text": "special tooling",
+          "mentions": 1,
+          "documents": 6
+        },
+        {
+          "text": "special test equipment",
+          "mentions": 1,
+          "documents": 10
+        },
+        {
+          "text": "personal protection equipment",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "license_type": {
+      "total_unique": 4,
+      "total_mentions": 4,
+      "top_entities": [
+        {
+          "text": "dsp-5",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "dsp-61",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "dsp-73",
+          "mentions": 1,
+          "documents": 3
+        },
+        {
+          "text": "dsp-85",
+          "mentions": 1,
+          "documents": 2
+        }
+      ]
+    },
+    "assessment_tool": {
+      "total_unique": 1,
+      "total_mentions": 1,
+      "top_entities": [
+        {
+          "text": "swot",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    },
+    "inspection_method": {
+      "total_unique": 2,
+      "total_mentions": 2,
+      "top_entities": [
+        {
+          "text": "ndi",
+          "mentions": 1,
+          "documents": 2
+        },
+        {
+          "text": "radiographic inspection",
+          "mentions": 1,
+          "documents": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "instructions": "All questions have been answered. No further action needed.",
+  "summary": {
+    "total_questions": 15,
+    "answered": 15,
+    "unanswered": 0,
+    "iteration": 5
+  },
+  "unanswered_questions": [],
+  "answered_questions": [
+    {
+      "id": "Q001",
+      "question": "What is the primary use case for analyzing these documents?",
+      "context": "The corpus contains mixed document types (HR forms, safety procedures, quality checklists). Understanding the goal helps prioritize which entities and relationships to extract.",
+      "importance": "critical",
+      "category": "purpose",
+      "suggested_answers": [
+        "Document workflow automation",
+        "Compliance tracking",
+        "Knowledge management",
+        "Process standardization",
+        "Other"
+      ],
+      "answer": "These documents are apart of a Northrop Grumman corporate document set known as the 'PrOP' (principals and Operating Practices). This collection is specifically used by the 'Defense Systems' Sector of the corporation. The 'Defense Systems' Sector is made up of several 'Divisions' including : 'SDS'(Strategic Detterant Systems), 'GBMR'(Global Battle Management and Readiness), 'Weapon Systems', and 'Command and Control Weapons Integration' Divisions. With that context, the purpose of this pipeline is to ultimately create a meaningful and customized : metadata schema for document enrichment, approach to embedding and ingesting the documents into a vector database, approach to crafting a usefull relationship map with a Neo4j graph database and to develop a Master Hierarchical Entity list for NER.",
+      "answered": true
+    },
+    {
+      "id": "Q002",
+      "question": "Are you primarily interested in tracking document metadata, extracting procedural information, or identifying relationships between forms?",
+      "context": "Some documents appear to be form templates while others contain procedural content. The extraction strategy differs significantly between these types.",
+      "importance": "high",
+      "category": "content_focus",
+      "suggested_answers": [
+        "Document metadata and versioning",
+        "Procedural steps and requirements",
+        "Form field structures",
+        "All of the above"
+      ],
+      "answer": "Yes, all of these things are important as well as mapping document relationships and extracting good Entities for LLM guided NER . This pipeline is the 'preprocessing step prior to embedding generation and ingestion. It will be used to bring structure to unstructured datasets/corpora so that we can more easily make use of unstructured data in a more timely manner",
+      "answered": true
+    },
+    {
+      "id": "Q003",
+      "question": "Do the document naming conventions (LC-*, F*, ASIC-*) represent different departments, processes, or document categories?",
+      "context": "Understanding the naming scheme would help categorize documents and identify organizational structure patterns.",
+      "importance": "medium",
+      "category": "structure",
+      "suggested_answers": [
+        "Different departments",
+        "Document types/categories",
+        "Process workflows",
+        "Location codes",
+        "Unsure"
+      ],
+      "answer": "Yes the naming conventions have an inherent meaning, I will need you to discern what you can from the document context in conjunction with the file titles ",
+      "answered": true
+    },
+    {
+      "id": "Q004",
+      "question": "Should the analysis focus on current active documents or include historical/revision tracking?",
+      "context": "Several documents show revision numbers (R-2, R-5) and dates, suggesting version control is important.",
+      "importance": "medium",
+      "category": "scope",
+      "suggested_answers": [
+        "Current versions only",
+        "Include revision history",
+        "Focus on most recent per document type"
+      ],
+      "answer": "capturing current version will become an important facet of the enrichment, however I do not believe this corpus has many documents with multiple versions present, yet.",
+      "answered": true
+    },
+    {
+      "id": "Q005",
+      "question": "Are there specific compliance standards or regulatory requirements these documents must meet?",
+      "context": "References to AS9102 aerospace standards and DoD requirements suggest regulatory compliance tracking might be important.",
+      "importance": "medium",
+      "category": "compliance",
+      "suggested_answers": [
+        "AS9102/Aerospace standards",
+        "DoD/Defense regulations",
+        "Internal company standards",
+        "Multiple standards",
+        "Not applicable"
+      ],
+      "answer": "no regulatory compliance efforts need to be undertaken at this time. But for additional context these documents do play a large role in maintaining or current ISO certifications",
+      "answered": true
+    },
+    {
+      "id": "Q001",
+      "question": "Should the pipeline prioritize extracting organizational hierarchy (SDS, GBMR, Weapon Systems, C2WI divisions) as key entities, or focus more on operational processes and procedures within documents?",
+      "context": "This affects the NER entity prioritization and relationship mapping approach for the Neo4j graph database",
+      "importance": "high",
+      "category": "taxonomy",
+      "suggested_answers": [
+        "Organizational hierarchy focus",
+        "Operational processes focus",
+        "Equal priority for both"
+      ],
+      "answer": "Equal priority for both",
+      "answered": "Equal priority for both"
+    },
+    {
+      "id": "Q002",
+      "question": "For the document naming conventions (LC-*, F*, ASIC-*), do you want the pipeline to automatically infer and tag the document categories, or should it extract this meaning from document content and cross-reference with filenames?",
+      "context": "This determines whether to build a naming convention lookup table or use content analysis to understand document types",
+      "importance": "high",
+      "category": "structure",
+      "suggested_answers": [
+        "Auto-infer from naming patterns",
+        "Extract from content and cross-reference",
+        "Hybrid approach"
+      ],
+      "answer": "A more meaningfull approach would be reviewing the document properties. Specifically the following fields: 'Process Category' (responsible department), 'Item type'(Form, Knowledge Base, Manual, Process, Work Instruction), 'Entity'(Determines applicable Division, campus or project)",
+      "answered": "A more meaningfull approach would be reviewing the document properties. Specifically the following fields: 'Process Category' (responsible department), 'Item type'(Form, Knowledge Base, Manual, Process, Work Instruction), 'Entity'(Determines applicable Division, campus or project)"
+    },
+    {
+      "id": "Q003",
+      "question": "Given the ISO certification context, should the pipeline identify and extract quality management elements (procedures, controls, responsibilities) as a specific entity class?",
+      "context": "This would help structure documents for ISO compliance tracking and create relevant metadata fields",
+      "importance": "medium",
+      "category": "taxonomy",
+      "suggested_answers": [
+        "Yes, create ISO-specific entity class",
+        "No, treat as general procedural content",
+        "Include but don't prioritize"
+      ],
+      "answer": "Yes, create ISO-specific entity class",
+      "answered": "Yes, create ISO-specific entity class"
+    },
+    {
+      "id": "Q001",
+      "question": "How can the pipeline access the document properties you mentioned ('Process Category', 'Item type', 'Entity')? Are these embedded as PDF metadata, stored in a separate database/spreadsheet, or contained within the document content itself?",
+      "context": "These properties are essential for the meaningful categorization approach you described, but they're not visible in the current document content previews",
+      "importance": "critical",
+      "category": "structure",
+      "suggested_answers": [
+        "PDF metadata fields",
+        "Separate database/spreadsheet",
+        "Within document headers/content",
+        "Document management system"
+      ],
+      "answer": "these are visible in the MS office application under file -> info -> properties. As such they should be apart of the document metadata or found in the .zip xml",
+      "answered": "these are visible in the MS office application under file -> info -> properties. As such they should be apart of the document metadata or found in the .zip xml"
+    },
+    {
+      "id": "Q002",
+      "question": "For the Master Hierarchical Entity list, should the four divisions (SDS, GBMR, Weapon Systems, C2WI) be treated as top-level categories, or is there a higher organizational structure above them within Defense Systems?",
+      "context": "Understanding the complete hierarchy will ensure proper entity relationship mapping in Neo4j",
+      "importance": "high",
+      "category": "taxonomy",
+      "suggested_answers": [
+        "Divisions are top-level",
+        "There are higher organizational levels",
+        "Varies by document type"
+      ],
+      "answer": "The Sector (Defense Systems) should be the highest 'organizational' level",
+      "answered": "The Sector (Defense Systems) should be the highest 'organizational' level"
+    },
+    {
+      "id": "Q001",
+      "question": "Since you mentioned document properties are in MS Office metadata but the samples are PDFs, are these PDFs exported from Office documents (retaining metadata), or should the pipeline extract the 'Process Category', 'Item type', and 'Entity' fields from PDF content when metadata isn't available?",
+      "context": "This affects the technical approach for metadata extraction and determines fallback strategies",
+      "importance": "critical",
+      "category": "structure",
+      "suggested_answers": [
+        "PDFs retain Office metadata",
+        "Extract from content as fallback",
+        "Both approaches needed"
+      ],
+      "answer": "Both approaches needed",
+      "answered": "Both approaches needed"
+    },
+    {
+      "id": "Q002",
+      "question": "For the Neo4j relationship mapping, what types of relationships are most valuable to capture? Document-to-document references, organizational hierarchies, process dependencies, or form-to-procedure connections?",
+      "context": "This will guide the relationship extraction focus and graph schema design",
+      "importance": "high",
+      "category": "relationship",
+      "suggested_answers": [
+        "Process dependencies",
+        "Document references",
+        "Organizational hierarchies",
+        "All relationship types"
+      ],
+      "answer": "All relationship types",
+      "answered": "All relationship types"
+    },
+    {
+      "id": "Q001",
+      "question": "When PDFs lack Office metadata, should the pipeline extract 'Process Category', 'Item type', and 'Entity' by parsing document headers/content, or do you have a fallback mapping based on filename patterns (LC-*, F*, ASIC-*)?",
+      "context": "This affects the metadata extraction strategy - whether to build content parsers or filename-to-property lookup tables",
+      "importance": "critical",
+      "category": "structure",
+      "suggested_answers": [
+        "Parse from document content/headers",
+        "Use filename pattern mapping",
+        "Both approaches with priority order"
+      ],
+      "answer": "Parse from document",
+      "answered": "Parse from document"
+    },
+    {
+      "id": "Q002",
+      "question": "For the Master Hierarchical Entity list, should campus locations (like 'Middle River and Huntsville' seen in ASIC-E-2032a) be treated as a separate organizational level, or as attributes of divisions/projects?",
+      "context": "This determines if geography is a top-level entity class or a property, affecting both NER and Neo4j relationship modeling",
+      "importance": "high",
+      "category": "taxonomy",
+      "suggested_answers": [
+        "Separate organizational level (Sector > Division > Campus)",
+        "Attribute of divisions/projects",
+        "Depends on document context"
+      ],
+      "answer": "Attribute of divisions/projects",
+      "answered": "Attribute of divisions/projects"
+    },
+    {
+      "id": "Q003",
+      "question": "Should the pipeline treat Business Units (like 'Advanced Weapons BU' from F101-03-DSF) as equivalent to Divisions, or as a sub-level within the four main divisions?",
+      "context": "This clarifies the complete organizational hierarchy for proper entity classification and relationship mapping",
+      "importance": "high",
+      "category": "taxonomy",
+      "suggested_answers": [
+        "Equivalent to Divisions",
+        "Sub-level within Divisions",
+        "Separate parallel structure"
+      ],
+      "answer": "Sub-level within Divisions",
+      "answered": "Sub-level within Divisions"
+    }
+  ],
+  "corpus_knowledge": {
+    "purpose": null,
+    "domain": null,
+    "confidence": 0.0
+  }
+}

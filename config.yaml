@@ -1,0 +1,230 @@
+# Document Analysis Configuration
+
+# Source Configuration
+source:
+  directory: "C:\\Users\\Gavin\\Desktop\\sector_prop\\sector_prop_artifacts\\docs"
+  supported_formats:
+    - pdf
+    - docx
+    - xlsx
+    - csv
+    - txt
+    - md
+  recursive: true
+  exclude_patterns:
+    - "*.tmp"
+    - "~$*"
+    - ".git/*"
+
+# LLM Configuration
+llm:
+  primary_provider: "claude"  # claude, openai, or azure
+  model:
+    claude: "claude-sonnet-4-5-20250929"
+    openai: "gpt-4-turbo-preview"
+    azure: "gpt-4o"  # Your Azure deployment model
+  api_keys:
+    claude: ${ANTHROPIC_API_KEY}
+    openai: ${OPENAI_API_KEY}
+    azure: ${AZURE_OPENAI_API_KEY}
+  azure:
+    endpoint: ${AZURE_OPENAI_ENDPOINT}  # e.g., https://your-resource.openai.azure.com/
+    deployment: ${AZURE_OPENAI_DEPLOYMENT}  # Your deployment name
+    api_version: "2024-02-15-preview"
+  max_retries: 3
+  timeout: 60
+
+# Processing Configuration
+processing:
+  batch_size: 10
+  max_workers: 5
+  chunk_size: 2000  # characters
+  chunk_overlap: 200
+
+# Entity Extraction
+entities:
+  types:
+    - Organization
+    - System
+    - Component
+    - Requirement
+    - Standard
+    - Deliverable
+    - Personnel
+    - Location
+  confidence_threshold: 0.7
+
+# Relationship Discovery
+relationships:
+  types:
+    - REFERENCES
+    - GOVERNS
+    - IMPLEMENTS
+    - SUPPORTS
+    - SUPERSEDES
+    - CONFLICTS_WITH
+    - RELATED_TO
+  confidence_threshold: 0.6
+  min_shared_entities: 3
+
+# Clustering
+clustering:
+  algorithm: "hierarchical"  # hierarchical, kmeans, dbscan
+  min_cluster_size: 2
+  similarity_threshold: 0.5
+
+# Neo4j Configuration
+neo4j:
+  uri: ${NEO4J_URI}
+  username: ${NEO4J_USERNAME}
+  password: ${NEO4J_PASSWORD}
+  database: ${NEO4J_DATABASE}
+  batch_size: 1000
+
+# Vector Database - PostgreSQL + pgvector
+vector_db:
+  enabled: true
+  provider: "pgvector"
+  host: localhost
+  port: 5432
+  database: document_analysis
+  username: postgres
+  password: admin
+  
+  # Embedding Configuration - Standard OpenAI
+  # Requires: OPENAI_API_KEY environment variable
+  # Options: "text-embedding-3-small" (1536 dim), "text-embedding-3-large" (3072 dim), "text-embedding-ada-002" (1536 dim)
+  embedding_model: "text-embedding-3-small"
+  dimension: 1536
+  
+  # PGPT Integration - Tables populated by Phase 06
+  # Phase 06 populates these tables:
+  #   - data_embeddings: PGPT-compatible embeddings with enrichment metadata (chunks)
+  #   - data_docstore: Original document data (if needed)
+  #   - data_indexstore: Index configuration (if needed)
+  #   - pipeline_enrichment: Detailed enrichment data from our pipeline (NEW)
+  pgpt_tables:
+    embeddings: "data_embeddings"       # PGPT vector table (main)
+    docstore: "data_docstore"           # PGPT document store
+    indexstore: "data_indexstore"       # PGPT index store
+    enrichment: "pipeline_enrichment"   # Our detailed enrichment table
+
+# Output Configuration
+output:
+  reports_directory: "analysis_reports"
+  cypher_file: "knowledge_graph.cypher"
+  formats:
+    - json
+    - markdown
+    - csv
+
+# Quality Assurance
+quality:
+  validation_enabled: true
+  sample_size: 10  # documents to validate
+  min_coverage: 0.95
+  min_accuracy: 0.90
+
+# Pipeline Configuration
+pipeline:
+  # Schema Discovery
+  schema_discovery:
+    sample_size: 50  # Number of documents to sample for taxonomy discovery
+    min_entity_frequency: 3  # Minimum times an entity type must appear
+    
+  # Interactive Engagement
+  interactive:
+    max_questions: 20  # Maximum clarification questions to generate
+    question_categories:
+      - domain_context
+      - entity_relationships
+      - taxonomy_validation
+      - conflict_resolution
+    
+  # Baseline Extraction
+  baseline:
+    enable_filename_extraction: true
+    enable_keyword_extraction: true
+    enable_regex_patterns: true
+    
+  # LLM Enrichment
+  llm_enrichment:
+    batch_size: 10  # Documents per LLM call (cost optimization)
+    max_batches: null  # Limit batches for testing (null = unlimited)
+    skip_if_baseline_sufficient: true
+    confidence_boost_factor: 0.15
+    
+  # Vector Population (Phase 06) - PGPT Integration
+  vector_population:
+    enabled: true
+    batch_size: 50  # Documents per processing batch
+    
+    # Chunking strategy (adaptive sentence boundary recommended)
+    chunk_size: 1000  # Characters per chunk (recommended: 1000)
+    chunk_overlap: 200  # Overlap between chunks (recommended: 200, 20% of chunk_size)
+    chunking_strategy: "adaptive_sentence_boundary"  # adaptive_sentence_boundary, fixed_size, or section_based
+    
+    # Priority metadata fields for PGPT filtering
+    metadata_fields:
+      - department
+      - process_category
+      - item_type
+      - location_campus
+      - document_type
+      - status
+      - priority
+    
+    # PGPT tables (existing structure in private-gpt)
+    pgpt_tables:
+      docstore: "data_docstore"
+      embeddings: "data_embeddings"
+      indexstore: "data_indexstore"
+    
+    # Pipeline enrichment table (new for detailed metadata)
+    enrichment_table: "pipeline_enrichment"
+    
+  # Conflict Detection
+  conflict_detection:
+    enable_rule_based: true
+    enable_pattern_based: true
+    enable_llm_based: true
+    llm_batch_size: 5  # Document pairs per LLM call
+    similarity_threshold: 0.75
+    max_pairs_to_analyze: 500  # Limit for large corpora
+    
+  # Artifact Creation
+  artifacts:
+    generate_master_index: true
+    generate_ontology: true
+    generate_glossary: true
+    generate_document_map: true
+    generate_quality_report: true
+    generate_enrichment_guide: true
+    
+  # Knowledge Graph
+  knowledge_graph:
+    enable_neo4j: true
+    create_indexes: true
+    batch_import: true
+    
+  # Checkpointing
+  checkpointing:
+    enabled: true
+    directory: "checkpoints"
+    save_after_each_phase: true
+    compress: false
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "pipeline.log"
+  console: true
+
+# Performance
+performance:
+  enable_metrics: true
+  track_llm_usage: true
+  track_costs: true
+  metrics_file: "performance_metrics.json"
+

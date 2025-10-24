@@ -1,0 +1,13 @@
+# Testing-Only Requirements
+# Minimal requirements for running tests only
+# Install with: pip install -r requirements-test.txt
+
+# Core production requirements
+-r requirements.txt
+
+# Testing Framework
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+

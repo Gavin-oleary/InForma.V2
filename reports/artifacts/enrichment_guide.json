@@ -1,0 +1,802 @@
+{
+  "high_priority_documents": [
+    {
+      "doc_id": "DOC-0001",
+      "filename": "ASIC-E-2020b.pdf",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0009",
+      "filename": "LC-M-F384.pdf",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0069",
+      "filename": "ASIC-E-2020a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0089",
+      "filename": "ASIC-Q-0502a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0095",
+      "filename": "ASIC-Q-0509a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0103",
+      "filename": "ASIC-Q-0522a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0104",
+      "filename": "ASIC-Q-0522b.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0184",
+      "filename": "E-212-002-ABLF.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0452",
+      "filename": "LC-C-F054A.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0453",
+      "filename": "LC-C-F054B.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0541",
+      "filename": "LC-K-0608-F003.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0673",
+      "filename": "LC-Q-1043-F002.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0726",
+      "filename": "LC-R-F001.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1204",
+      "filename": "WR-A-F0050-a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1267",
+      "filename": "WR-K-F1000-b.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1322",
+      "filename": "WR-M-F6050-a.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1323",
+      "filename": "WR-M-F6050-b.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1365",
+      "filename": "WR-Q-F3050-d.docx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1519",
+      "filename": "N-203-001-ABLF.xlsx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1520",
+      "filename": "N-203-002-ABLF.xlsx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1542",
+      "filename": "Q-800-003-ABLF.xlsx",
+      "priority_score": 10,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0185",
+      "filename": "E-212-003-ABLF.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0558",
+      "filename": "LC-K-F101.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0649",
+      "filename": "LC-Q-0906.15-F001.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0683",
+      "filename": "LC-Q-1047-F002.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0883",
+      "filename": "Q-024-005-ABLF.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0891",
+      "filename": "Q-025-001-ABLF.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1026",
+      "filename": "R-200-005-ABLF.docx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1440",
+      "filename": "ASIC-Q-0509b.xlsx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1463",
+      "filename": "E-103-001-ABLF.xlsx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1501",
+      "filename": "LC-I-0406-F001.xlsx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1509",
+      "filename": "LC-M-F040.xlsx",
+      "priority_score": 8,
+      "reasons": [
+        "missing_department",
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0086",
+      "filename": "ASIC-Q-0104b.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0092",
+      "filename": "ASIC-Q-0507a.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0093",
+      "filename": "ASIC-Q-0507b.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0179",
+      "filename": "E-208-001-ABLF.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0285",
+      "filename": "F-840-002-MA.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0291",
+      "filename": "F-920-002-MA.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0293",
+      "filename": "F-920-004-OP.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0331",
+      "filename": "FAA Form 8130-3.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0333",
+      "filename": "FD-810-001-OP.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0339",
+      "filename": "H-003-001-ABLF.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0388",
+      "filename": "K-317-002-ABLF.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0580",
+      "filename": "LC-M-0304-F004.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0613",
+      "filename": "LC-M-2005-F001.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1314",
+      "filename": "WR-M-F0010-s.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1316",
+      "filename": "WR-M-F0010-v.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1320",
+      "filename": "WR-M-F4200.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1324",
+      "filename": "WR-M-F6050-c.docx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1497",
+      "filename": "LC-A-F004.xlsx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1499",
+      "filename": "LC-E-021-F001A.xlsx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_doc_type",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1512",
+      "filename": "LC-M-F099.xlsx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1515",
+      "filename": "LC-Q-1336M-F061E.xlsx",
+      "priority_score": 7,
+      "reasons": [
+        "missing_department",
+        "low_entities",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0110",
+      "filename": "ASIC-T-0200b.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0265",
+      "filename": "F-720-003-HR.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0270",
+      "filename": "F-810-004-OP.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0360",
+      "filename": "K-200-001-ABLF.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0477",
+      "filename": "LC-H-0403-F003.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0557",
+      "filename": "LC-K-F060.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0567",
+      "filename": "LC-M-0111M-F001.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0616",
+      "filename": "LC-M-2215-F001.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0618",
+      "filename": "LC-M-F140.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0646",
+      "filename": "LC-Q-0906.07-F002.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0650",
+      "filename": "LC-Q-0906.15-F002.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0668",
+      "filename": "LC-Q-1018.60-F001 .docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0714",
+      "filename": "LC-Q-2221-F001.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0885",
+      "filename": "Q-024-011-ABLF.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0886",
+      "filename": "Q-024-012-ABLF.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-0983",
+      "filename": "QA 012.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1025",
+      "filename": "R-200-002-ABLF.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1049",
+      "filename": "SMA-D-0200b.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1310",
+      "filename": "WR-M-F0010-h.docx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1460",
+      "filename": "E-019-003-ABLF.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1476",
+      "filename": "F-103-001-ABLF.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1495",
+      "filename": "K-350-001-ABLF.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1503",
+      "filename": "LC-I-0407-F001.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1507",
+      "filename": "LC-M-F016.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1543",
+      "filename": "Q-800-005-ABLF.xlsx",
+      "priority_score": 5,
+      "reasons": [
+        "missing_department",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1575",
+      "filename": "conflict_report.md",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    },
+    {
+      "doc_id": "DOC-1576",
+      "filename": "conflict_report.md",
+      "priority_score": 5,
+      "reasons": [
+        "missing_doc_type",
+        "isolated"
+      ]
+    }
+  ],
+  "missing_metadata_documents": [],
+  "low_entity_documents": [],
+  "isolated_documents": [],
+  "recommendations": []
+}

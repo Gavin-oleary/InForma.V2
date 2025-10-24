@@ -1,0 +1,755 @@
+{
+  "departments": {
+    "DefenseSystems": {
+      "keywords": [
+        "Defense Systems",
+        "NGDS",
+        "Northrop Grumman Defense Systems",
+        "DS"
+      ],
+      "confidence_weights": {
+        "Defense Systems": 0.95,
+        "NGDS": 0.9,
+        "Northrop Grumman Defense Systems": 0.95,
+        "DS": 0.7
+      },
+      "description": "Primary defense systems sector of Northrop Grumman"
+    },
+    "HumanResources": {
+      "keywords": [
+        "HR",
+        "Human Resources",
+        "HR Representative",
+        "HRSCDMS"
+      ],
+      "confidence_weights": {
+        "HR": 0.85,
+        "Human Resources": 0.95,
+        "HR Representative": 0.9,
+        "HRSCDMS": 0.8
+      },
+      "description": "Human resources department handling employee relations and benefits"
+    },
+    "QualityAssurance": {
+      "keywords": [
+        "QA",
+        "Quality",
+        "Mission Assurance",
+        "MA"
+      ],
+      "confidence_weights": {
+        "QA": 0.9,
+        "Quality": 0.8,
+        "Mission Assurance": 0.85,
+        "MA": 0.7
+      },
+      "description": "Quality assurance and mission assurance functions"
+    },
+    "Operations": {
+      "keywords": [
+        "Operations",
+        "Manufacturing",
+        "Production",
+        "Logistics"
+      ],
+      "confidence_weights": {
+        "Operations": 0.9,
+        "Manufacturing": 0.85,
+        "Production": 0.8,
+        "Logistics": 0.75
+      },
+      "description": "Manufacturing and operational functions"
+    },
+    "Engineering": {
+      "keywords": [
+        "Engineering",
+        "Mechanical Engineering",
+        "Design"
+      ],
+      "confidence_weights": {
+        "Engineering": 0.9,
+        "Mechanical Engineering": 0.85,
+        "Design": 0.7
+      },
+      "description": "Engineering design and development functions"
+    },
+    "AdvancedWeaponsBU": {
+      "keywords": [
+        "Advanced Weapons BU",
+        "Advanced Weapons",
+        "Weapons"
+      ],
+      "confidence_weights": {
+        "Advanced Weapons BU": 0.95,
+        "Advanced Weapons": 0.8,
+        "Weapons": 0.6
+      },
+      "description": "Advanced weapons business unit"
+    }
+  },
+  "document_types": {
+    "Form": {
+      "keywords": [
+        "Form",
+        "DSF",
+        "Request",
+        "Evaluation"
+      ],
+      "filename_patterns": [
+        "*-DSF.*",
+        "F*-*-DSF.*",
+        "LC-*-F*.*"
+      ],
+      "confidence_weights": {
+        "Form": 0.9,
+        "DSF": 0.95,
+        "Request": 0.7,
+        "Evaluation": 0.8
+      }
+    },
+    "Manual": {
+      "keywords": [
+        "Manual",
+        "MPM",
+        "Management Processes Manual"
+      ],
+      "filename_patterns": [
+        "*-M.*",
+        "*M.*"
+      ],
+      "confidence_weights": {
+        "Manual": 0.95,
+        "MPM": 0.9,
+        "Management Processes Manual": 0.95
+      }
+    },
+    "WorkInstruction": {
+      "keywords": [
+        "Work Instruction",
+        "WI",
+        "Instruction"
+      ],
+      "filename_patterns": [
+        "*-W.*",
+        "*-ABLW.*"
+      ],
+      "confidence_weights": {
+        "Work Instruction": 0.95,
+        "WI": 0.8,
+        "Instruction": 0.7
+      }
+    },
+    "Procedure": {
+      "keywords": [
+        "Procedure",
+        "OP",
+        "Operating Procedure"
+      ],
+      "filename_patterns": [
+        "*-OP.*",
+        "LC-*.*"
+      ],
+      "confidence_weights": {
+        "Procedure": 0.9,
+        "OP": 0.85,
+        "Operating Procedure": 0.9
+      }
+    },
+    "Checklist": {
+      "keywords": [
+        "Check List",
+        "Checklist",
+        "Drawing Check List"
+      ],
+      "filename_patterns": [
+        "ASIC-E-*.*"
+      ],
+      "confidence_weights": {
+        "Check List": 0.9,
+        "Checklist": 0.9,
+        "Drawing Check List": 0.95
+      }
+    },
+    "Policy": {
+      "keywords": [
+        "Policy",
+        "Quality Policy"
+      ],
+      "filename_patterns": [
+        "A-*.*"
+      ],
+      "confidence_weights": {
+        "Policy": 0.9,
+        "Quality Policy": 0.95
+      }
+    },
+    "Tag": {
+      "keywords": [
+        "Tag",
+        "Warning",
+        "Cease Operations"
+      ],
+      "filename_patterns": [
+        "*TAG*",
+        "LC-M-*.*"
+      ],
+      "confidence_weights": {
+        "Tag": 0.9,
+        "Warning": 0.8,
+        "Cease Operations": 0.95
+      }
+    },
+    "Spreadsheet": {
+      "keywords": [
+        "Turtle Diagram",
+        "Audit",
+        "Storage"
+      ],
+      "filename_patterns": [
+        "*.xlsx",
+        "*.xls"
+      ],
+      "confidence_weights": {
+        "Turtle Diagram": 0.8,
+        "Audit": 0.7,
+        "Storage": 0.6
+      }
+    }
+  },
+  "entity_types": {
+    "Person": {
+      "keywords": [
+        "person"
+      ],
+      "confidence_weights": {
+        "person": 0.75
+      }
+    },
+    "Role": {
+      "keywords": [
+        "role"
+      ],
+      "confidence_weights": {
+        "role": 0.75
+      }
+    },
+    "Department": {
+      "keywords": [
+        "department"
+      ],
+      "confidence_weights": {
+        "department": 0.75
+      }
+    },
+    "Document": {
+      "keywords": [
+        "document"
+      ],
+      "confidence_weights": {
+        "document": 0.75
+      }
+    },
+    "Equipment": {
+      "keywords": [
+        "equipment"
+      ],
+      "confidence_weights": {
+        "equipment": 0.75
+      }
+    },
+    "Process": {
+      "keywords": [
+        "process"
+      ],
+      "confidence_weights": {
+        "process": 0.75
+      }
+    },
+    "Standard": {
+      "keywords": [
+        "standard"
+      ],
+      "confidence_weights": {
+        "standard": 0.75
+      }
+    },
+    "Requirement": {
+      "keywords": [
+        "requirement"
+      ],
+      "confidence_weights": {
+        "requirement": 0.75
+      }
+    },
+    "Location": {
+      "keywords": [
+        "location"
+      ],
+      "confidence_weights": {
+        "location": 0.75
+      }
+    },
+    "Date": {
+      "keywords": [
+        "date"
+      ],
+      "confidence_weights": {
+        "date": 0.75
+      }
+    },
+    "Program": {
+      "keywords": [
+        "program"
+      ],
+      "confidence_weights": {
+        "program": 0.75
+      }
+    },
+    "Contract": {
+      "keywords": [
+        "contract"
+      ],
+      "confidence_weights": {
+        "contract": 0.75
+      }
+    },
+    "Training": {
+      "keywords": [
+        "training"
+      ],
+      "confidence_weights": {
+        "training": 0.75
+      }
+    },
+    "Employee": {
+      "keywords": [
+        "employee"
+      ],
+      "confidence_weights": {
+        "employee": 0.75
+      }
+    }
+  },
+  "relationship_patterns": {
+    "REFERENCES": {
+      "indicators": [
+        "see document",
+        "refer to",
+        "reference:",
+        "as specified in"
+      ],
+      "confidence_threshold": 0.9,
+      "direction": "directional"
+    },
+    "RELATED_TO": {
+      "indicators": [
+        "related to",
+        "associated with",
+        "in conjunction with"
+      ],
+      "confidence_threshold": 0.7,
+      "direction": "bidirectional"
+    },
+    "SUPERSEDES": {
+      "indicators": [
+        "supersedes",
+        "replaces",
+        "obsoletes",
+        "revision of"
+      ],
+      "confidence_threshold": 0.95,
+      "direction": "directional"
+    },
+    "GOVERNS": {
+      "indicators": [
+        "shall comply with",
+        "governed by",
+        "in accordance with",
+        "per"
+      ],
+      "confidence_threshold": 0.85,
+      "direction": "directional"
+    },
+    "IMPLEMENTS": {
+      "indicators": [
+        "implements",
+        "implementation of",
+        "based on"
+      ],
+      "confidence_threshold": 0.8,
+      "direction": "directional"
+    }
+  },
+  "domain_terms": [
+    "NCR",
+    "Cage Code",
+    "ISO 9001:2015",
+    "Internal Design Review",
+    "Solumina",
+    "IDIQ",
+    "QMS",
+    "TOP",
+    "CATS",
+    "Task Order",
+    "PTO",
+    "AS9100",
+    "1ERP",
+    "DPAS Rating",
+    "Non-Conformance Record",
+    "Drawing Check List",
+    "SharePoint",
+    "M&IR",
+    "First Article",
+    "Paid Time Off",
+    "Temporary Operating Procedure",
+    "Defense Priorities and Allocation System",
+    "Traceability",
+    "Energetic Operations",
+    "Calibration",
+    "Quality Management System",
+    "Configuration Management",
+    "Manufacturing & Inspection Record"
+  ],
+  "acronyms": {
+    "DRAWN": null,
+    "DATE": null,
+    "ISO": null,
+    "NGC": null,
+    "CAD": null,
+    "AR": null,
+    "XX": null,
+    "MDL": null,
+    "CM": null,
+    "EAMR": null,
+    "FN": "Check Find Numbers",
+    "AIC": null,
+    "SHOWN": null,
+    "FOR": null,
+    "PAID": null,
+    "TIME": null,
+    "OFF": null,
+    "DUE": null,
+    "TO": null,
+    "BU": null,
+    "ID": null,
+    "DSM": null,
+    "PTO": "Existing Paid Time Off",
+    "HR": null,
+    "NOTES": null,
+    "USE": null,
+    "ONLY": null,
+    "DSF": null,
+    "CATS": null,
+    "MYID": null,
+    "NGID": null,
+    "SAP": null,
+    "CA": null,
+    "TS": null,
+    "OLAP": null,
+    "AEFO": null,
+    "LC": null,
+    "CEASE": null,
+    "TAG": null,
+    "UNTIL": null,
+    "THIS": null,
+    "IS": null,
+    "BY": null,
+    "OF": null,
+    "OPERA": null,
+    "ION": null,
+    "OR": null,
+    "DY": null,
+    "DEPT": null,
+    "EXT": null,
+    "ACTION": null,
+    "TAKEN": null,
+    "RESP": null,
+    "AGENCY": null,
+    "ISSUED": null,
+    "WHITE": null,
+    "RIG": null,
+    "NAL": null,
+    "NATCR": null,
+    "WHEN": null,
+    "FILS": null,
+    "HA": null,
+    "CREEN": null,
+    "YELLOW": null,
+    "BUFF": null,
+    "CARO": null,
+    "COG": null,
+    "NII": null,
+    "ANT": null,
+    "SA": null,
+    "QA": null,
+    "RE": null,
+    "CON": null,
+    "TI": null,
+    "ACHED": null,
+    "NT": null,
+    "PROM": null,
+    "NENTI": null,
+    "AD": null,
+    "IACENT": null,
+    "FU": null,
+    "NC": null,
+    "FILES": null,
+    "AS": null,
+    "NO": null,
+    "ARE": null,
+    "ONLINE": null,
+    "VERIFY": null,
+    "ANY": null,
+    "COPY": null,
+    "THE": null,
+    "SYSTEM": null,
+    "BEFORE": null,
+    "WR": null,
+    "MPM": "This Management Processes Manual",
+    "NGDS": "Northrop Grumman Defense Systems",
+    "OU": "Operating Unit",
+    "PEAR": "Process Effectiveness Assessment Report",
+    "PSG": "Process Steering Group",
+    "QSMR": "Quality System Management Representative",
+    "LX": "Learning Exchange",
+    "MMOU": null,
+    "MA": null,
+    "FTW": "Northrop Grumman",
+    "ALL": null,
+    "IR": null,
+    "NA": null,
+    "DCMA": null,
+    "PA": null,
+    "QMS": null,
+    "CO": null,
+    "DSO": null,
+    "DS": null,
+    "CTM": null,
+    "ABLW": null,
+    "ABLF": null,
+    "NUMBER": null,
+    "TITLE": null,
+    "TX": null,
+    "QM": null,
+    "SOW": null,
+    "OEM": null,
+    "TAYS": null,
+    "TOP": "Temporary Operating Procedure",
+    "NOT": null,
+    "NCR": "Conformance Record",
+    "AP": null,
+    "AN": null,
+    "PPCB": null,
+    "DC": "Document Control",
+    "UOP": "Unit Operating Procedure",
+    "RSP": "Route Sequencing Procedure",
+    "SOI": "Shop Operating Instruction",
+    "HOPS": null,
+    "OSHA": null,
+    "CFR": null,
+    "SDS": null,
+    "ABLSE": null,
+    "ATK": null,
+    "WO": null,
+    "IDIQ": null,
+    "DPAS": null,
+    "DD": null,
+    "OCOI": null,
+    "SLIN": null,
+    "ODC": null,
+    "FAR": null,
+    "OTHER": null,
+    "TERMS": null,
+    "AND": null,
+    "TASK": null,
+    "ORDER": null,
+    "REMAIN": null,
+    "APPLY": null,
+    "DOCCTL": null,
+    "NEEDED": null,
+    "REASON": null,
+    "NAME": null,
+    "GOP": null,
+    "ETC": null,
+    "MUST": null,
+    "BE": null,
+    "NLT": null,
+    "MRP": null,
+    "DEPTS": null,
+    "NEW": null,
+    "UPDATE": null,
+    "DSHQ": null,
+    "VA": null,
+    "RM": null,
+    "LEAD": null,
+    "MI": null,
+    "POC": null,
+    "EXPORT": null,
+    "IMPORT": null,
+    "REAL": null,
+    "ESTATE": null,
+    "GLOBAL": null,
+    "SUPPLY": null,
+    "CHAIN": null,
+    "HUMAN": null,
+    "LEGAL": null,
+    "US": null,
+    "BOX": null,
+    "DOC": null,
+    "ASIC": null,
+    "PH": null,
+    "ABLH": null,
+    "LT": null,
+    "ABLM": null,
+    "OP": null,
+    "REPORT": null,
+    "PHASE": null,
+    "LLM": null,
+    "USAGE": null,
+    "COSTS": null,
+    "API": null,
+    "ENTITY": null,
+    "CORPUS": null,
+    "LLC": null,
+    "SMA": null,
+    "DOCX": null,
+    "MISHAP": null,
+    "EVENT": null,
+    "DATA": null,
+    "TYPE": null,
+    "FINAL": null,
+    "INJURY": null,
+    "DAMAGE": null,
+    "BOTH": null,
+    "TOTAL": null,
+    "MORE": null,
+    "LOST": null,
+    "CHANGE": null,
+    "JOB": null,
+    "REPAIR": null,
+    "LIST": null,
+    "QTY": null,
+    "COST": null,
+    "LABOR": null,
+    "BRIEF": null,
+    "ROOT": null,
+    "CAUSE": null,
+    "OFFICE": null,
+    "GFR": null,
+    "MM": null,
+    "YYYY": null,
+    "INST": null,
+    "AFI": null,
+    "FAIR": "First Article Inspection Reports",
+    "CR": null,
+    "FAI": "First Article Inspection",
+    "DPD": null,
+    "FORM": null,
+    "PART": null,
+    "INDEX": null,
+    "BOM": "Materials",
+    "SITE": null,
+    "MES": null,
+    "CPATS": null,
+    "EH": null,
+    "MGMT": null,
+    "FOUND": null,
+    "MFS": null,
+    "LOCAL": null,
+    "LAKE": null,
+    "CREW": null,
+    "TEAM": null,
+    "LEVEL": null,
+    "PRINT": null,
+    "MEDIA": null,
+    "NG": null,
+    "PLI": null,
+    "CD": null,
+    "NOTE": null,
+    "QPSL": "Qualified Product Suppliers List",
+    "ABL": null,
+    "MBOM": null,
+    "PR": null,
+    "TDP": null,
+    "ERB": null,
+    "SRB": null,
+    "IPT": null,
+    "ASL": null,
+    "PO": null,
+    "CFM": null,
+    "GFM": null,
+    "IWO": null,
+    "QS": null,
+    "OCM": null,
+    "COTS": null,
+    "FIUO": "Shelf\nFor Internal Use Only",
+    "COGNOS": null,
+    "IAW": null,
+    "FSO": null,
+    "ISSM": null,
+    "DTA": null,
+    "RW": null,
+    "ISSO": null,
+    "DAAPM": null,
+    "DCSA": null,
+    "ACSII": null,
+    "HTML": null,
+    "JPG": null,
+    "GIF": null,
+    "BMP": null,
+    "CEIS": null,
+    "AFT": null,
+    "SME": null,
+    "TPI": null,
+    "DVD": null,
+    "DL": null,
+    "CUI": null,
+    "RD": null,
+    "FRD": null,
+    "FGI": null,
+    "NOFORN": null,
+    "NATO": null,
+    "CNWDI": null,
+    "COMSEC": null,
+    "CRYPTO": null,
+    "SSS": null,
+    "PCAB": null,
+    "PN": null,
+    "ESD": null,
+    "FOD": null,
+    "PQDR": null,
+    "RCN": "Control Number Report Control Number",
+    "NSN": null,
+    "IT": null,
+    "DEVICE": null,
+    "USER": null,
+    "RECORD": null,
+    "ISG": "Information Security\n Group",
+    "CSOC": null,
+    "WILL": null,
+    "MODEL": null,
+    "SIZE": null,
+    "SERIAL": null,
+    "EOP": null,
+    "DM": null,
+    "DOP": "Department Operating Procedure",
+    "SIP": "Shop Inspection Procedure",
+    "SOP": "Shop Operating Procedure",
+    "MCP": "Metrology Calibration Procedure",
+    "PP": "Process Plan",
+    "TCUA": null,
+    "MRB": "Material Review Board",
+    "ITC": "International Trade Compliance"
+  },
+  "doc_id_patterns": [
+    "ASIC-E-NUM",
+    "LC-H-NUM",
+    "LC-M-NUM",
+    "LC-Q-NUM"
+  ],
+  "metadata": {
+    "discovery_confidence": 0.88,
+    "iteration": 1,
+    "generated_at": "2025-10-23T11:33:53.100119"
+  }
+}

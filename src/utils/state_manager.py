@@ -1,0 +1,261 @@
+"""
+Pipeline State Management
+Handles checkpointing and state persistence between pipeline phases
+"""
+
+from pathlib import Path
+from typing import Dict, List, Any, Optional
+from dataclasses import dataclass, field, asdict
+from datetime import datetime
+import json
+import pickle
+import logging
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class PipelineState:
+    """Tracks pipeline execution state and progress"""
+    
+    # Configuration
+    source_directory: str
+    output_directory: str
+    
+    # Phase completion tracking
+    phases_completed: List[str] = field(default_factory=list)
+    current_phase: Optional[str] = None
+    
+    # Document tracking
+    total_documents: int = 0
+    documents_processed: int = 0
+    documents_failed: int = 0
+    
+    # Artifact paths
+    artifacts: Dict[str, str] = field(default_factory=dict)
+    
+    # Metadata
+    started_at: str = field(default_factory=lambda: datetime.now().isoformat())
+    last_updated: str = field(default_factory=lambda: datetime.now().isoformat())
+    
+    # Phase-specific data
+    phase_data: Dict[str, Any] = field(default_factory=dict)
+
+
+class PipelineStateManager:
+    """
+    Manages pipeline state persistence
+    Allows resuming from checkpoints
+    """
+    
+    def __init__(self, output_dir: Path):
+        self.output_dir = Path(output_dir)
+        self.output_dir.mkdir(exist_ok=True, parents=True)
+        
+        self.state_file = self.output_dir / "pipeline_state.json"
+        self.checkpoint_dir = self.output_dir / "checkpoints"
+        self.checkpoint_dir.mkdir(exist_ok=True)
+        
+        self.state: Optional[PipelineState] = None
+    
+    def initialize_state(self, source_directory: str) -> PipelineState:
+        """Initialize new pipeline state"""
+        
+        self.state = PipelineState(
+            source_directory=source_directory,
+            output_directory=str(self.output_dir)
+        )
+        
+        self.save_state()
+        logger.info(f"Initialized new pipeline state")
+        return self.state
+    
+    def load_state(self) -> Optional[PipelineState]:
+        """Load existing pipeline state"""
+        
+        if not self.state_file.exists():
+            return None
+        
+        try:
+            with open(self.state_file, 'r', encoding='utf-8') as f:
+                state_dict = json.load(f)
+            
+            self.state = PipelineState(**state_dict)
+            logger.info(f"Loaded pipeline state: {len(self.state.phases_completed)} phases completed")
+            return self.state
+        
+        except Exception as e:
+            logger.error(f"Failed to load pipeline state: {e}")
+            return None
+    
+    def save_state(self):
+        """Save current pipeline state"""
+        
+        if not self.state:
+            return
+        
+        self.state.last_updated = datetime.now().isoformat()
+        
+        with open(self.state_file, 'w', encoding='utf-8') as f:
+            json.dump(asdict(self.state), f, indent=2, ensure_ascii=False)
+        
+        logger.debug("Pipeline state saved")
+    
+    def mark_phase_started(self, phase_name: str):
+        """Mark a phase as started"""
+        
+        if not self.state:
+            raise RuntimeError("State not initialized")
+        
+        self.state.current_phase = phase_name
+        self.save_state()
+        
+        logger.info(f"Phase started: {phase_name}")
+    
+    def mark_phase_completed(self, phase_name: str, phase_data: Dict = None):
+        """Mark a phase as completed"""
+        
+        if not self.state:
+            raise RuntimeError("State not initialized")
+        
+        if phase_name not in self.state.phases_completed:
+            self.state.phases_completed.append(phase_name)
+        
+        if phase_data:
+            self.state.phase_data[phase_name] = phase_data
+        
+        self.state.current_phase = None
+        self.save_state()
+        
+        logger.info(f"Phase completed: {phase_name}")
+    
+    def is_phase_completed(self, phase_name: str) -> bool:
+        """Check if phase has been completed"""
+        
+        if not self.state:
+            return False
+        
+        return phase_name in self.state.phases_completed
+    
+    def get_phase_data(self, phase_name: str) -> Optional[Dict]:
+        """Get data saved by a completed phase"""
+        
+        if not self.state:
+            return None
+        
+        return self.state.phase_data.get(phase_name)
+    
+    def save_checkpoint(self, checkpoint_name: str, data: Any):
+        """Save a checkpoint file"""
+        
+        checkpoint_path = self.checkpoint_dir / f"{checkpoint_name}.pkl"
+        
+        with open(checkpoint_path, 'wb') as f:
+            pickle.dump(data, f)
+        
+        # Also save artifact path in state
+        if self.state:
+            self.state.artifacts[checkpoint_name] = str(checkpoint_path)
+            self.save_state()
+        
+        logger.info(f"Checkpoint saved: {checkpoint_name}")
+    
+    def load_checkpoint(self, checkpoint_name: str) -> Optional[Any]:
+        """Load a checkpoint file"""
+        
+        checkpoint_path = self.checkpoint_dir / f"{checkpoint_name}.pkl"
+        
+        if not checkpoint_path.exists():
+            logger.warning(f"Checkpoint not found: {checkpoint_name}")
+            return None
+        
+        try:
+            with open(checkpoint_path, 'rb') as f:
+                data = pickle.load(f)
+            
+            logger.info(f"Checkpoint loaded: {checkpoint_name}")
+            return data
+        
+        except Exception as e:
+            logger.error(f"Failed to load checkpoint {checkpoint_name}: {e}")
+            return None
+    
+    def reset_pipeline(self, keep_artifacts: bool = False):
+        """Reset pipeline state (for re-running from scratch)"""
+        
+        if self.state:
+            source_dir = self.state.source_directory
+            
+            if keep_artifacts:
+                artifacts = self.state.artifacts
+                self.state = PipelineState(
+                    source_directory=source_dir,
+                    output_directory=str(self.output_dir),
+                    artifacts=artifacts
+                )
+            else:
+                self.state = PipelineState(
+                    source_directory=source_dir,
+                    output_directory=str(self.output_dir)
+                )
+            
+            self.save_state()
+            logger.info("Pipeline state reset")
+    
+    def get_resumable_phases(self) -> List[str]:
+        """Get list of phases that can be resumed/rerun"""
+        
+        all_phases = [
+            "00_preprocessing",
+            "01_schema_discovery",
+            "02_interactive_engagement",
+            "03_baseline_extraction",
+            "04_llm_enrichment",
+            "05_artifact_creation",
+            "06_relationship_discovery",
+            "07_conflict_detection",
+            "08_knowledge_graph",
+            "09_generate_reports"
+        ]
+        
+        if not self.state:
+            return all_phases
+        
+        # Return phases not yet completed
+        return [p for p in all_phases if p not in self.state.phases_completed]
+    
+    def print_status(self):
+        """Print current pipeline status"""
+        
+        if not self.state:
+            print("No pipeline state found")
+            return
+        
+        print(f"\n{'='*80}")
+        print("PIPELINE STATUS")
+        print(f"{'='*80}")
+        print(f"Source Directory: {self.state.source_directory}")
+        print(f"Output Directory: {self.state.output_directory}")
+        print(f"Started: {self.state.started_at}")
+        print(f"Last Updated: {self.state.last_updated}")
+        print(f"\nDocuments:")
+        print(f"  Total: {self.state.total_documents}")
+        print(f"  Processed: {self.state.documents_processed}")
+        print(f"  Failed: {self.state.documents_failed}")
+        print(f"\nPhases Completed: {len(self.state.phases_completed)}/10")
+        for phase in self.state.phases_completed:
+            print(f"  ✓ {phase}")
+        
+        resumable = self.get_resumable_phases()
+        if resumable:
+            print(f"\nNext Phases ({len(resumable)}):")
+            for phase in resumable[:5]:
+                print(f"  ○ {phase}")
+        
+        if self.state.artifacts:
+            print(f"\nArtifacts Generated: {len(self.state.artifacts)}")
+            for name in list(self.state.artifacts.keys())[:5]:
+                print(f"  • {name}")
+        
+        print(f"{'='*80}\n")
+
