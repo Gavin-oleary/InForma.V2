@@ -401,11 +401,35 @@ Example:
     async def calculate_scores(self, answers: List[str]):
         """
         Calculate two-tiered scores (Objective + Quality).
-        This will be implemented in Task 2.4
+        Uses discovery-mode scoring to avoid circular logic.
         """
-        # Placeholder for now
-        self.objective_score = 0.5
-        self.quality_score = 0.5
+        from src.utils.discovery_scoring import DiscoveryScoring
+        
+        # Initialize scorer if not already done
+        if not hasattr(self, 'scorer'):
+            self.scorer = DiscoveryScoring(self.basic_stats)
+        
+        # Calculate scores
+        objective, quality, components = self.scorer.calculate_scores(
+            all_answers=self.qa_history_answers(),
+            questions=self.questions
+        )
+        
+        # Update scores
+        self.objective_score = objective
+        self.quality_score = quality
+        
+        # Update component scores
+        self.coherence_score = components.get('coherence', 0.0)
+        self.grounding_score = components.get('grounding', 0.0)
+        self.consistency_score = components.get('consistency', 0.0)
+        self.completeness_score = components.get('completeness', 0.0)
+        self.specificity_score = components.get('specificity', 0.0)
+        self.llm_confidence = components.get('llm_confidence', 0.0)
+    
+    def qa_history_answers(self) -> List[str]:
+        """Extract just the answers from QA history"""
+        return [qa['answer'] for qa in self.qa_history]
     
     async def extract_corpus_knowledge(self, answers: List[str]):
         """
