@@ -56,25 +56,28 @@ async def run_schema_discovery(
     
     # Check prerequisites
     if not state_manager.is_phase_completed("00_preprocessing"):
-        raise RuntimeError("Preprocessing phase not completed. Run 00_setup_and_preprocessing.py first.")
+        raise RuntimeError("Preprocessing phase not completed. Run 00_preprocessing.py first.")
+    
+    if not state_manager.is_phase_completed("01_interactive_engagement"):
+        logger.warning("Interactive engagement not completed. Schema discovery will proceed with default assumptions.")
     
     # Check if phase already completed
-    if state_manager.is_phase_completed("01_schema_discovery") and not force_rerun:
+    if state_manager.is_phase_completed("02_schema_discovery") and not force_rerun:
         logger.info("Schema discovery phase already completed. Use --force to rerun.")
         return
     
     # Initialize metrics
     metrics = AnalysisMetrics()
-    metrics.start_phase("01_schema_discovery")
+    metrics.start_phase("02_schema_discovery")
     
     print(f"\n{'='*80}")
-    print("PHASE 01: SCHEMA DISCOVERY")
+    print("PHASE 02: SCHEMA DISCOVERY")
     print(f"{'='*80}")
     print(f"Sample Size: {sample_size} documents")
     print(f"Analysis Depth: {depth}")
     print()
     
-    state_manager.mark_phase_started("01_schema_discovery")
+    state_manager.mark_phase_started("02_schema_discovery")
     
     try:
         # Load documents from checkpoint
@@ -140,22 +143,22 @@ async def run_schema_discovery(
             'schema_path': str(schema_path)
         }
         
-        state_manager.mark_phase_completed("01_schema_discovery", phase_data)
+        state_manager.mark_phase_completed("02_schema_discovery", phase_data)
         
         print(f"\n{'='*80}")
-        print("PHASE 01 COMPLETE")
+        print("PHASE 02 COMPLETE")
         print(f"{'='*80}")
         print(f"Departments discovered: {len(discovered_schema.departments)}")
         print(f"Document types discovered: {len(discovered_schema.document_types)}")
         print(f"Entity types discovered: {len(discovered_schema.entity_types)}")
         print(f"Discovery confidence: {discovered_schema.discovery_confidence:.2f}")
         print(f"Schema saved to: {schema_path}")
-        print(f"\nNext phase: 02_interactive_engagement.py")
+        print(f"\nNext phase: 03_baseline_extraction.py")
         print(f"{'='*80}\n")
     
     except Exception as e:
         logger.error(f"Schema discovery phase failed: {e}", exc_info=True)
-        metrics.end_phase("01_schema_discovery")
+        metrics.end_phase("02_schema_discovery")
         raise
 
 
