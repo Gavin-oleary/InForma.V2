@@ -47,6 +47,7 @@ sys.path.insert(0, str(project_root))
 
 from src.utils.state_manager import PipelineStateManager
 from src.utils.user_prompts import UserPrompts
+from src.utils.progress_manager import get_progress_manager, reset_progress_manager
 
 # Import phase runners
 import importlib
@@ -107,17 +108,9 @@ async def run_all_phases(
     
     start_time = datetime.now()
     
-    print(f"\n{'='*80}")
-    print("DOCUMENT ANALYSIS PIPELINE")
-    print(f"{'='*80}")
-    print(f"Started: {start_time.strftime('%Y-%m-%d %H:%M:%S')}")
-    print(f"Source: {source_directory}")
-    print(f"Mode: {'Resume' if resume else 'Force All' if force_all else 'Normal'}")
-    if stop_after:
-        print(f"Stop After: {stop_after}")
-    if non_interactive:
-        print(f"Non-Interactive: Yes (auto-skip prompts)")
-    print(f"{'='*80}\n")
+    # Initialize progress manager
+    progress = get_progress_manager(total_phases=len(PHASES), non_interactive=non_interactive)
+    progress.start_pipeline(source_directory)
     
     # Setup output directory
     if output_directory is None:
@@ -141,12 +134,13 @@ async def run_all_phases(
     phases_skipped = 0
     phases_failed = 0
     
-    for phase_module, phase_function in PHASES:
+    for phase_idx, (phase_module, phase_function) in enumerate(PHASES):
         phase_name = phase_module.replace("_", " ").title()
+        phase_num = int(phase_module.split('_')[1]) if '_' in phase_module else phase_idx
         
         # Check if should run
         if resume and state_manager.is_phase_completed(phase_module):
-            print(f"[SKIP] {phase_name} (already completed)")
+            progress.skip_phase(phase_num, phase_name, "already completed")
             phases_skipped += 1
             continue
         
@@ -214,7 +208,7 @@ async def run_all_phases(
                 
                 if not run_interactive:
                     # Skip phase 01
-                    print(f"[SKIP] {phase_name} (user declined)")
+                    progress.skip_phase(phase_num, phase_name, "user declined")
                     phases_skipped += 1
                     continue
         
@@ -235,53 +229,36 @@ async def run_all_phases(
             
             if not run_conflict:
                 # Skip phase 09
-                print(f"[SKIP] {phase_name} (user declined)")
+                progress.skip_phase(phase_num, phase_name, "user declined")
                 phases_skipped += 1
                 continue
         
+        # Start phase progress
+        progress.start_phase(phase_num, phase_name)
+        
         # Run phase
-        print(f"\n[RUN] {phase_name}")
         success = await run_phase(phase_module, phase_function, **kwargs)
         
         if success:
             phases_run += 1
+            progress.complete_phase(success=True)
             
             # Check if we should stop after this phase
             if stop_after and (phase_module == stop_after or phase_module.replace("phase_", "") == stop_after.replace("phase_", "")):
-                print(f"\n{'='*80}")
-                print(f"✓ Stopping after {phase_name} as requested")
-                print(f"{'='*80}\n")
+                progress.print_message(f"\n✓ Stopping after {phase_name} as requested", style="bold green")
                 break
         else:
             phases_failed += 1
+            progress.complete_phase(success=False, message=f"Phase {phase_name} failed")
             logger.error(f"Phase {phase_name} failed. Pipeline stopped.")
             break
     
-    # Final summary
-    end_time = datetime.now()
-    duration = end_time - start_time
-    
-    print(f"\n{'='*80}")
-    print("PIPELINE SUMMARY")
-    print(f"{'='*80}")
-    print(f"Completed: {end_time.strftime('%Y-%m-%d %H:%M:%S')}")
-    print(f"Duration: {duration}")
-    print(f"\nPhases:")
-    print(f"  Completed: {phases_run}")
-    print(f"  Skipped: {phases_skipped}")
-    print(f"  Failed: {phases_failed}")
-    
-    if phases_failed == 0:
-        print(f"\n✓ Pipeline completed successfully!")
-    else:
-        print(f"\n✗ Pipeline failed")
-    
-    print(f"\nOutput directory: {output_dir}")
+    # Complete pipeline progress
+    progress.complete_pipeline(success=(phases_failed == 0))
     
     # Print state
-    state_manager.print_status()
-    
-    print(f"{'='*80}\n")
+    if not non_interactive:
+        state_manager.print_status()
     
     return phases_failed == 0
 
